@@ -1,0 +1,349 @@
+Crate {
+    id: NodeId(4294967040),
+    attrs: [],
+    items: [
+        Item {
+            attrs: [],
+            id: NodeId(4294967040),
+            span: src/main.rs:2:1: 4:2 (#0),
+            vis: Visibility {
+                kind: Inherited,
+                span: src/main.rs:2:1: 2:1 (#0),
+            },
+            kind: Fn(
+                Fn {
+                    defaultness: Implicit,
+                    ident: t1#0,
+                    generics: Generics {
+                        params: [],
+                        where_clause: WhereClause {
+                            has_where_token: false,
+                            predicates: [],
+                            span: src/main.rs:2:28: 2:28 (#0),
+                        },
+                        span: src/main.rs:2:12: 2:12 (#0),
+                    },
+                    sig: FnSig {
+                        header: FnHeader {
+                            constness: No,
+                            coroutine_marker: Some(
+                                CoroutineMarker {
+                                    kind: Async,
+                                    span: src/main.rs:2:1: 2:6 (#0),
+                                    closure_id: NodeId(4294967040),
+                                    return_impl_trait_id: NodeId(4294967040),
+                                },
+                            ),
+                            safety: Default,
+                            ext: None,
+                        },
+                        decl: FnDecl {
+                            inputs: [
+                                Param {
+                                    attrs: [],
+                                    ty: Ty {
+                                        id: NodeId(4294967040),
+                                        kind: Path(
+                                            None,
+                                            Path {
+                                                span: src/main.rs:2:17: 2:20 (#0),
+                                                segments: [
+                                                    PathSegment {
+                                                        ident: u64#0,
+                                                        id: NodeId(4294967040),
+                                                        args: None,
+                                                    },
+                                                ],
+                                            },
+                                        ),
+                                        span: src/main.rs:2:17: 2:20 (#0),
+                                    },
+                                    pat: Pat {
+                                        id: NodeId(4294967040),
+                                        kind: Ident(
+                                            BindingMode(
+                                                No,
+                                                Not,
+                                            ),
+                                            p1#0,
+                                            None,
+                                        ),
+                                        span: src/main.rs:2:13: 2:15 (#0),
+                                    },
+                                    id: NodeId(4294967040),
+                                    span: src/main.rs:2:13: 2:20 (#0),
+                                    is_placeholder: false,
+                                    has_const_keyword: false,
+                                },
+                            ],
+                            output: Ty(
+                                Ty {
+                                    id: NodeId(4294967040),
+                                    kind: Path(
+                                        None,
+                                        Path {
+                                            span: src/main.rs:2:25: 2:28 (#0),
+                                            segments: [
+                                                PathSegment {
+                                                    ident: u32#0,
+                                                    id: NodeId(4294967040),
+                                                    args: None,
+                                                },
+                                            ],
+                                        },
+                                    ),
+                                    span: src/main.rs:2:25: 2:28 (#0),
+                                },
+                            ),
+                        },
+                        span: src/main.rs:2:1: 2:28 (#0),
+                    },
+                    contract: None,
+                    define_opaque: None,
+                    body: Some(
+                        Block {
+                            stmts: [
+                                Stmt {
+                                    id: NodeId(4294967040),
+                                    kind: Expr(
+                                        Expr {
+                                            id: NodeId(4294967040),
+                                            kind: Ret(
+                                                Some(
+                                                    Expr {
+                                                        id: NodeId(4294967040),
+                                                        kind: Cast(
+                                                            Expr {
+                                                                id: NodeId(4294967040),
+                                                                kind: Path(
+                                                                    None,
+                                                                    Path {
+                                                                        span: src/main.rs:3:12: 3:14 (#0),
+                                                                        segments: [
+                                                                            PathSegment {
+                                                                                ident: p1#0,
+                                                                                id: NodeId(4294967040),
+                                                                                args: None,
+                                                                            },
+                                                                        ],
+                                                                    },
+                                                                ),
+                                                                span: src/main.rs:3:12: 3:14 (#0),
+                                                                attrs: [],
+                                                                tokens: None,
+                                                            },
+                                                            Ty {
+                                                                id: NodeId(4294967040),
+                                                                kind: Path(
+                                                                    None,
+                                                                    Path {
+                                                                        span: src/main.rs:3:18: 3:21 (#0),
+                                                                        segments: [
+                                                                            PathSegment {
+                                                                                ident: u32#0,
+                                                                                id: NodeId(4294967040),
+                                                                                args: None,
+                                                                            },
+                                                                        ],
+                                                                    },
+                                                                ),
+                                                                span: src/main.rs:3:18: 3:21 (#0),
+                                                            },
+                                                        ),
+                                                        span: src/main.rs:3:12: 3:21 (#0),
+                                                        attrs: [],
+                                                        tokens: None,
+                                                    },
+                                                ),
+                                            ),
+                                            span: src/main.rs:3:5: 3:21 (#0),
+                                            attrs: [],
+                                            tokens: None,
+                                        },
+                                    ),
+                                    span: src/main.rs:3:5: 3:21 (#0),
+                                },
+                            ],
+                            id: NodeId(4294967040),
+                            rules: Default,
+                            span: src/main.rs:2:28: 4:2 (#0),
+                        },
+                    ),
+                    eii_impl: None,
+                },
+            ),
+            tokens: None,
+        },
+        Item {
+            attrs: [],
+            id: NodeId(4294967040),
+            span: src/main.rs:6:1: 10:2 (#0),
+            vis: Visibility {
+                kind: Inherited,
+                span: src/main.rs:6:1: 6:1 (#0),
+            },
+            kind: Fn(
+                Fn {
+                    defaultness: Implicit,
+                    ident: main#0,
+                    generics: Generics {
+                        params: [],
+                        where_clause: WhereClause {
+                            has_where_token: false,
+                            predicates: [],
+                            span: src/main.rs:6:10: 6:10 (#0),
+                        },
+                        span: src/main.rs:6:8: 6:8 (#0),
+                    },
+                    sig: FnSig {
+                        header: FnHeader {
+                            constness: No,
+                            coroutine_marker: None,
+                            safety: Default,
+                            ext: None,
+                        },
+                        decl: FnDecl {
+                            inputs: [],
+                            output: Default(
+                                src/main.rs:6:10: 6:10 (#0),
+                            ),
+                        },
+                        span: src/main.rs:6:1: 6:10 (#0),
+                    },
+                    contract: None,
+                    define_opaque: None,
+                    body: Some(
+                        Block {
+                            stmts: [
+                                Stmt {
+                                    id: NodeId(4294967040),
+                                    kind: Let(
+                                        Local {
+                                            id: NodeId(4294967040),
+                                            super_: None,
+                                            pat: Pat {
+                                                id: NodeId(4294967040),
+                                                kind: Ident(
+                                                    BindingMode(
+                                                        No,
+                                                        Not,
+                                                    ),
+                                                    ans#0,
+                                                    None,
+                                                ),
+                                                span: src/main.rs:7:9: 7:12 (#0),
+                                            },
+                                            ty: None,
+                                            kind: Init(
+                                                Expr {
+                                                    id: NodeId(4294967040),
+                                                    kind: Binary(
+                                                        Spanned {
+                                                            node: Add,
+                                                            span: src/main.rs:7:17: 7:18 (#0),
+                                                        },
+                                                        Expr {
+                                                            id: NodeId(4294967040),
+                                                            kind: Lit(
+                                                                Lit {
+                                                                    kind: Integer,
+                                                                    symbol: "41",
+                                                                    suffix: None,
+                                                                },
+                                                            ),
+                                                            span: src/main.rs:7:15: 7:17 (#0),
+                                                            attrs: [],
+                                                            tokens: None,
+                                                        },
+                                                        Expr {
+                                                            id: NodeId(4294967040),
+                                                            kind: Lit(
+                                                                Lit {
+                                                                    kind: Integer,
+                                                                    symbol: "1",
+                                                                    suffix: None,
+                                                                },
+                                                            ),
+                                                            span: src/main.rs:7:18: 7:19 (#0),
+                                                            attrs: [],
+                                                            tokens: None,
+                                                        },
+                                                    ),
+                                                    span: src/main.rs:7:15: 7:19 (#0),
+                                                    attrs: [],
+                                                    tokens: None,
+                                                },
+                                            ),
+                                            span: src/main.rs:7:5: 7:20 (#0),
+                                            colon_sp: None,
+                                            attrs: [],
+                                            tokens: None,
+                                        },
+                                    ),
+                                    span: src/main.rs:7:5: 7:20 (#0),
+                                },
+                                Stmt {
+                                    id: NodeId(4294967040),
+                                    kind: MacCall(
+                                        MacCallStmt {
+                                            mac: MacCall {
+                                                path: Path {
+                                                    span: src/main.rs:9:5: 9:12 (#0),
+                                                    segments: [
+                                                        PathSegment {
+                                                            ident: println#0,
+                                                            id: NodeId(4294967040),
+                                                            args: None,
+                                                        },
+                                                    ],
+                                                },
+                                                args: DelimArgs {
+                                                    dspan: DelimSpan {
+                                                        open: src/main.rs:9:13: 9:14 (#0),
+                                                        close: src/main.rs:9:35: 9:36 (#0),
+                                                    },
+                                                    delim: Parenthesis,
+                                                    tokens: TokenStream(
+                                                        [
+                                                            Token(
+                                                                Token {
+                                                                    kind: Literal(
+                                                                        Lit {
+                                                                            kind: Str,
+                                                                            symbol: "Hello, world {ans}!",
+                                                                            suffix: None,
+                                                                        },
+                                                                    ),
+                                                                    span: src/main.rs:9:14: 9:35 (#0),
+                                                                },
+                                                                JointHidden,
+                                                            ),
+                                                        ],
+                                                    ),
+                                                },
+                                            },
+                                            style: Semicolon,
+                                            attrs: [],
+                                            tokens: None,
+                                        },
+                                    ),
+                                    span: src/main.rs:9:5: 9:37 (#0),
+                                },
+                            ],
+                            id: NodeId(4294967040),
+                            rules: Default,
+                            span: src/main.rs:6:11: 10:2 (#0),
+                        },
+                    ),
+                    eii_impl: None,
+                },
+            ),
+            tokens: None,
+        },
+    ],
+    spans: ModSpans {
+        inner_span: src/main.rs:2:1: 10:2 (#0),
+        inject_use_span: src/main.rs:2:1: 2:1 (#0),
+    },
+    is_placeholder: false,
+}

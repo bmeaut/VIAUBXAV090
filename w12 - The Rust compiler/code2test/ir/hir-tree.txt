@@ -1,0 +1,1284 @@
+DefId(0:0 ~ code2test[6c4d]) => OwnerNodes {
+    node: ParentedNode {
+        parent: 4294967040,
+        node: Crate(
+            Mod {
+                spans: ModSpans {
+                    inner_span: src/main.rs:2:1: 10:2 (#0),
+                    inject_use_span: src/main.rs:2:1: 2:1 (#0),
+                },
+                item_ids: [
+                    ItemId {
+                        owner_id: DefId(0:1 ~ code2test[6c4d]::std),
+                    },
+                    ItemId {
+                        owner_id: DefId(0:2 ~ code2test[6c4d]::{use#0}),
+                    },
+                    ItemId {
+                        owner_id: DefId(0:3 ~ code2test[6c4d]::t1),
+                    },
+                    ItemId {
+                        owner_id: DefId(0:6 ~ code2test[6c4d]::main),
+                    },
+                ],
+            },
+        ),
+    },
+    parents: [
+        (0, 4294967040),
+    ],
+    bodies: {},
+    opt_hash: Some(
+        Fingerprint(
+            3429119897073384014,
+            914115046910412573,
+        ),
+    ),
+}
+DefId(0:1 ~ code2test[6c4d]::std) => OwnerNodes {
+    node: ParentedNode {
+        parent: 4294967040,
+        node: Item(
+            Item {
+                owner_id: DefId(0:1 ~ code2test[6c4d]::std),
+                kind: ExternCrate(
+                    None,
+                    std#1,
+                ),
+                span: no-location (#1),
+                vis_span: no-location (#1),
+                eii: false,
+            },
+        ),
+    },
+    parents: [
+        (0, 4294967040),
+    ],
+    bodies: {},
+    opt_hash: Some(
+        Fingerprint(
+            7511185449593524135,
+            13530719731072555266,
+        ),
+    ),
+}
+DefId(0:2 ~ code2test[6c4d]::{use#0}) => OwnerNodes {
+    node: ParentedNode {
+        parent: 4294967040,
+        node: Item(
+            Item {
+                owner_id: DefId(0:2 ~ code2test[6c4d]::{use#0}),
+                kind: Use(
+                    UseTree {
+                        prefix: Path {
+                            span: no-location (#1),
+                            res: PerNS {
+                                value_ns: Some(
+                                    Err,
+                                ),
+                                type_ns: Some(
+                                    Err,
+                                ),
+                                macro_ns: Some(
+                                    Err,
+                                ),
+                            },
+                            segments: [
+                                PathSegment {
+                                    ident: std#1,
+                                    hir_id: HirId(DefId(0:2 ~ code2test[6c4d]::{use#0}).1),
+                                    res: Err,
+                                    args: None,
+                                    infer_args: false,
+                                    delegation_child_segment: false,
+                                },
+                                PathSegment {
+                                    ident: prelude#1,
+                                    hir_id: HirId(DefId(0:2 ~ code2test[6c4d]::{use#0}).2),
+                                    res: Err,
+                                    args: None,
+                                    infer_args: false,
+                                    delegation_child_segment: false,
+                                },
+                                PathSegment {
+                                    ident: rust_2024#1,
+                                    hir_id: HirId(DefId(0:2 ~ code2test[6c4d]::{use#0}).3),
+                                    res: Err,
+                                    args: None,
+                                    infer_args: false,
+                                    delegation_child_segment: false,
+                                },
+                            ],
+                        },
+                        kind: Glob,
+                    },
+                ),
+                span: no-location (#1),
+                vis_span: no-location (#1),
+                eii: false,
+            },
+        ),
+    },
+    parents: [
+        (0, 4294967040),
+        (1, 0),
+        (2, 0),
+        (3, 0),
+    ],
+    bodies: {},
+    opt_hash: Some(
+        Fingerprint(
+            6115231652116547903,
+            5150955444824364860,
+        ),
+    ),
+}
+DefId(0:3 ~ code2test[6c4d]::t1) => OwnerNodes {
+    node: ParentedNode {
+        parent: 4294967040,
+        node: Item(
+            Item {
+                owner_id: DefId(0:3 ~ code2test[6c4d]::t1),
+                kind: Fn {
+                    sig: FnSig {
+                        header: FnHeader {
+                            safety: Normal(
+                                Safe,
+                            ),
+                            constness: NotConst,
+                            asyncness: Async(
+                                src/main.rs:2:1: 2:6 (#0),
+                            ),
+                            abi: Rust,
+                        },
+                        decl: FnDecl {
+                            inputs: [
+                                Ty {
+                                    hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).24),
+                                    span: src/main.rs:2:17: 2:20 (#0),
+                                    kind: Path(
+                                        Resolved(
+                                            None,
+                                            Path {
+                                                span: src/main.rs:2:17: 2:20 (#0),
+                                                res: PrimTy(
+                                                    Uint(
+                                                        u64,
+                                                    ),
+                                                ),
+                                                segments: [
+                                                    PathSegment {
+                                                        ident: u64#0,
+                                                        hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).25),
+                                                        res: PrimTy(
+                                                            Uint(
+                                                                u64,
+                                                            ),
+                                                        ),
+                                                        args: None,
+                                                        infer_args: false,
+                                                        delegation_child_segment: false,
+                                                    },
+                                                ],
+                                            },
+                                        ),
+                                    ),
+                                },
+                            ],
+                            output: Return(
+                                Ty {
+                                    hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).32),
+                                    span: src/main.rs:2:25: 2:28 (#9),
+                                    kind: OpaqueDef(
+                                        OpaqueTy {
+                                            hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).26),
+                                            def_id: DefId(0:4 ~ code2test[6c4d]::t1::{opaque#0}),
+                                            bounds: [
+                                                Trait(
+                                                    PolyTraitRef {
+                                                        bound_generic_params: [],
+                                                        modifiers: TraitBoundModifiers {
+                                                            constness: Never,
+                                                            polarity: Positive,
+                                                        },
+                                                        trait_ref: TraitRef {
+                                                            path: Path {
+                                                                span: src/main.rs:2:25: 2:28 (#9),
+                                                                res: Def(
+                                                                    Trait,
+                                                                    DefId(2:58033 ~ core[349f]::future::future::Future),
+                                                                ),
+                                                                segments: [
+                                                                    PathSegment {
+                                                                        ident: future_trait#9,
+                                                                        hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).30),
+                                                                        res: Def(
+                                                                            Trait,
+                                                                            DefId(2:58033 ~ core[349f]::future::future::Future),
+                                                                        ),
+                                                                        args: Some(
+                                                                            GenericArgs {
+                                                                                args: [],
+                                                                                constraints: [
+                                                                                    AssocItemConstraint {
+                                                                                        hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).29),
+                                                                                        ident: Output#0,
+                                                                                        gen_args: GenericArgs {
+                                                                                            args: [],
+                                                                                            constraints: [],
+                                                                                            parenthesized: No,
+                                                                                            span_ext: no-location (#0),
+                                                                                        },
+                                                                                        kind: Equality {
+                                                                                            term: Ty(
+                                                                                                Ty {
+                                                                                                    hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).27),
+                                                                                                    span: src/main.rs:2:25: 2:28 (#0),
+                                                                                                    kind: Path(
+                                                                                                        Resolved(
+                                                                                                            None,
+                                                                                                            Path {
+                                                                                                                span: src/main.rs:2:25: 2:28 (#0),
+                                                                                                                res: PrimTy(
+                                                                                                                    Uint(
+                                                                                                                        u32,
+                                                                                                                    ),
+                                                                                                                ),
+                                                                                                                segments: [
+                                                                                                                    PathSegment {
+                                                                                                                        ident: u32#0,
+                                                                                                                        hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).28),
+                                                                                                                        res: PrimTy(
+                                                                                                                            Uint(
+                                                                                                                                u32,
+                                                                                                                            ),
+                                                                                                                        ),
+                                                                                                                        args: None,
+                                                                                                                        infer_args: false,
+                                                                                                                        delegation_child_segment: false,
+                                                                                                                    },
+                                                                                                                ],
+                                                                                                            },
+                                                                                                        ),
+                                                                                                    ),
+                                                                                                },
+                                                                                            ),
+                                                                                        },
+                                                                                        span: src/main.rs:2:25: 2:28 (#9),
+                                                                                    },
+                                                                                ],
+                                                                                parenthesized: No,
+                                                                                span_ext: no-location (#0),
+                                                                            },
+                                                                        ),
+                                                                        infer_args: false,
+                                                                        delegation_child_segment: false,
+                                                                    },
+                                                                ],
+                                                            },
+                                                            hir_ref_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).31),
+                                                        },
+                                                        span: src/main.rs:2:25: 2:28 (#9),
+                                                    },
+                                                ),
+                                            ],
+                                            origin: AsyncFn {
+                                                parent: DefId(0:3 ~ code2test[6c4d]::t1),
+                                                in_trait_or_impl: None,
+                                            },
+                                            span: src/main.rs:2:25: 2:28 (#9),
+                                        },
+                                    ),
+                                },
+                            ),
+                            fn_decl_kind: FnDeclFlags(
+                                "ImplicitSelfKind(None)",
+                                "NoLifetimeElision",
+                            ),
+                        },
+                        span: src/main.rs:2:1: 2:28 (#0),
+                    },
+                    ident: t1#0,
+                    generics: Generics {
+                        params: [],
+                        predicates: [],
+                        has_where_clause_predicates: false,
+                        where_clause_span: src/main.rs:2:28: 2:28 (#0),
+                        span: src/main.rs:2:12: 2:12 (#0),
+                    },
+                    body: BodyId {
+                        hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).23),
+                    },
+                    has_body: true,
+                },
+                span: src/main.rs:2:1: 4:2 (#0),
+                vis_span: src/main.rs:2:1: 2:1 (#0),
+                eii: false,
+            },
+        ),
+    },
+    parents: [
+        (0, 4294967040),
+        (1, 0),
+        (2, 6),
+        (3, 1),
+        (4, 5),
+        (5, 6),
+        (6, 7),
+        (7, 21),
+        (8, 9),
+        (9, 23),
+        (10, 11),
+        (11, 23),
+        (12, 19),
+        (13, 12),
+        (14, 13),
+        (15, 14),
+        (16, 15),
+        (17, 14),
+        (18, 17),
+        (19, 20),
+        (20, 21),
+        (21, 22),
+        (22, 23),
+        (23, 0),
+        (24, 0),
+        (25, 24),
+        (26, 32),
+        (27, 29),
+        (28, 27),
+        (29, 31),
+        (30, 31),
+        (31, 26),
+        (32, 0),
+    ],
+    bodies: {
+        22: Body {
+            params: [
+                Param {
+                    hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).11),
+                    pat: Pat {
+                        hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).10),
+                        kind: Binding(
+                            BindingMode(
+                                No,
+                                Mut,
+                            ),
+                            HirId(DefId(0:3 ~ code2test[6c4d]::t1).10),
+                            _task_context#0,
+                            None,
+                        ),
+                        span: src/main.rs:2:28: 4:2 (#0),
+                        default_binding_modes: true,
+                    },
+                    ty_span: src/main.rs:2:28: 4:2 (#0),
+                    span: src/main.rs:2:28: 4:2 (#0),
+                },
+            ],
+            value: Expr {
+                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).22),
+                kind: Block(
+                    Block {
+                        stmts: [
+                            Stmt {
+                                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).7),
+                                kind: Let(
+                                    LetStmt {
+                                        super_: None,
+                                        pat: Pat {
+                                            hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).2),
+                                            kind: Binding(
+                                                BindingMode(
+                                                    No,
+                                                    Not,
+                                                ),
+                                                HirId(DefId(0:3 ~ code2test[6c4d]::t1).2),
+                                                p1#0,
+                                                None,
+                                            ),
+                                            span: src/main.rs:2:13: 2:15 (#0),
+                                            default_binding_modes: true,
+                                        },
+                                        ty: None,
+                                        init: Some(
+                                            Expr {
+                                                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).5),
+                                                kind: Path(
+                                                    Resolved(
+                                                        None,
+                                                        Path {
+                                                            span: src/main.rs:2:13: 2:15 (#6),
+                                                            res: Local(
+                                                                HirId(DefId(0:3 ~ code2test[6c4d]::t1).3),
+                                                            ),
+                                                            segments: [
+                                                                PathSegment {
+                                                                    ident: p1#0,
+                                                                    hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).4),
+                                                                    res: Local(
+                                                                        HirId(DefId(0:3 ~ code2test[6c4d]::t1).3),
+                                                                    ),
+                                                                    args: None,
+                                                                    infer_args: true,
+                                                                    delegation_child_segment: false,
+                                                                },
+                                                            ],
+                                                        },
+                                                    ),
+                                                ),
+                                                span: src/main.rs:2:13: 2:15 (#6),
+                                            },
+                                        ),
+                                        els: None,
+                                        hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).6),
+                                        span: src/main.rs:2:13: 2:15 (#6),
+                                        source: AsyncFn,
+                                    },
+                                ),
+                                span: src/main.rs:2:13: 2:15 (#6),
+                            },
+                        ],
+                        expr: Some(
+                            Expr {
+                                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).20),
+                                kind: DropTemps(
+                                    Expr {
+                                        hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).19),
+                                        kind: Block(
+                                            Block {
+                                                stmts: [],
+                                                expr: Some(
+                                                    Expr {
+                                                        hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).13),
+                                                        kind: Ret(
+                                                            Some(
+                                                                Expr {
+                                                                    hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).14),
+                                                                    kind: Cast(
+                                                                        Expr {
+                                                                            hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).15),
+                                                                            kind: Path(
+                                                                                Resolved(
+                                                                                    None,
+                                                                                    Path {
+                                                                                        span: src/main.rs:3:12: 3:14 (#0),
+                                                                                        res: Local(
+                                                                                            HirId(DefId(0:3 ~ code2test[6c4d]::t1).2),
+                                                                                        ),
+                                                                                        segments: [
+                                                                                            PathSegment {
+                                                                                                ident: p1#0,
+                                                                                                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).16),
+                                                                                                res: Local(
+                                                                                                    HirId(DefId(0:3 ~ code2test[6c4d]::t1).2),
+                                                                                                ),
+                                                                                                args: None,
+                                                                                                infer_args: true,
+                                                                                                delegation_child_segment: false,
+                                                                                            },
+                                                                                        ],
+                                                                                    },
+                                                                                ),
+                                                                            ),
+                                                                            span: src/main.rs:3:12: 3:14 (#0),
+                                                                        },
+                                                                        Ty {
+                                                                            hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).17),
+                                                                            span: src/main.rs:3:18: 3:21 (#0),
+                                                                            kind: Path(
+                                                                                Resolved(
+                                                                                    None,
+                                                                                    Path {
+                                                                                        span: src/main.rs:3:18: 3:21 (#0),
+                                                                                        res: PrimTy(
+                                                                                            Uint(
+                                                                                                u32,
+                                                                                            ),
+                                                                                        ),
+                                                                                        segments: [
+                                                                                            PathSegment {
+                                                                                                ident: u32#0,
+                                                                                                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).18),
+                                                                                                res: PrimTy(
+                                                                                                    Uint(
+                                                                                                        u32,
+                                                                                                    ),
+                                                                                                ),
+                                                                                                args: None,
+                                                                                                infer_args: false,
+                                                                                                delegation_child_segment: false,
+                                                                                            },
+                                                                                        ],
+                                                                                    },
+                                                                                ),
+                                                                            ),
+                                                                        },
+                                                                    ),
+                                                                    span: src/main.rs:3:12: 3:21 (#0),
+                                                                },
+                                                            ),
+                                                        ),
+                                                        span: src/main.rs:3:5: 3:21 (#0),
+                                                    },
+                                                ),
+                                                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).12),
+                                                rules: DefaultBlock,
+                                                span: src/main.rs:2:28: 4:2 (#0),
+                                                targeted_by_break: false,
+                                            },
+                                            None,
+                                        ),
+                                        span: src/main.rs:2:28: 4:2 (#0),
+                                    },
+                                ),
+                                span: src/main.rs:2:28: 4:2 (#8),
+                            },
+                        ),
+                        hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).21),
+                        rules: DefaultBlock,
+                        span: src/main.rs:2:28: 4:2 (#8),
+                        targeted_by_break: false,
+                    },
+                    None,
+                ),
+                span: src/main.rs:2:28: 4:2 (#8),
+            },
+        },
+        23: Body {
+            params: [
+                Param {
+                    hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).1),
+                    pat: Pat {
+                        hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).3),
+                        kind: Binding(
+                            BindingMode(
+                                No,
+                                Not,
+                            ),
+                            HirId(DefId(0:3 ~ code2test[6c4d]::t1).3),
+                            p1#0,
+                            None,
+                        ),
+                        span: src/main.rs:2:13: 2:15 (#6),
+                        default_binding_modes: true,
+                    },
+                    ty_span: src/main.rs:2:17: 2:20 (#0),
+                    span: src/main.rs:2:13: 2:20 (#0),
+                },
+            ],
+            value: Expr {
+                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).23),
+                kind: Closure(
+                    Closure {
+                        def_id: DefId(0:5 ~ code2test[6c4d]::t1::{closure#0}),
+                        binder: Default,
+                        constness: NotConst,
+                        capture_clause: Ref,
+                        bound_generic_params: [],
+                        fn_decl: FnDecl {
+                            inputs: [
+                                Ty {
+                                    hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).9),
+                                    span: src/main.rs:2:28: 4:2 (#7),
+                                    kind: Path(
+                                        Resolved(
+                                            None,
+                                            Path {
+                                                span: src/main.rs:2:28: 4:2 (#7),
+                                                res: Def(
+                                                    Struct,
+                                                    DefId(2:58050 ~ core[349f]::future::ResumeTy),
+                                                ),
+                                                segments: [
+                                                    PathSegment {
+                                                        ident: ResumeTy#7,
+                                                        hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).8),
+                                                        res: Def(
+                                                            Struct,
+                                                            DefId(2:58050 ~ core[349f]::future::ResumeTy),
+                                                        ),
+                                                        args: None,
+                                                        infer_args: true,
+                                                        delegation_child_segment: false,
+                                                    },
+                                                ],
+                                            },
+                                        ),
+                                    ),
+                                },
+                            ],
+                            output: DefaultReturn(
+                                src/main.rs:2:28: 4:2 (#0),
+                            ),
+                            fn_decl_kind: FnDeclFlags(
+                                "ImplicitSelfKind(None)",
+                                "NoLifetimeElision",
+                            ),
+                        },
+                        body: BodyId {
+                            hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).22),
+                        },
+                        fn_decl_span: src/main.rs:2:1: 2:28 (#0),
+                        fn_arg_span: None,
+                        kind: Coroutine(
+                            Desugared(
+                                Async,
+                                Fn,
+                            ),
+                        ),
+                        explicit_captures: [],
+                    },
+                ),
+                span: src/main.rs:2:28: 4:2 (#0),
+            },
+        },
+    },
+    opt_hash: Some(
+        Fingerprint(
+            14509287036876021459,
+            12872044901718623580,
+        ),
+    ),
+}
+DefId(0:6 ~ code2test[6c4d]::main) => OwnerNodes {
+    node: ParentedNode {
+        parent: 4294967040,
+        node: Item(
+            Item {
+                owner_id: DefId(0:6 ~ code2test[6c4d]::main),
+                kind: Fn {
+                    sig: FnSig {
+                        header: FnHeader {
+                            safety: Normal(
+                                Safe,
+                            ),
+                            constness: NotConst,
+                            asyncness: NotAsync,
+                            abi: Rust,
+                        },
+                        decl: FnDecl {
+                            inputs: [],
+                            output: DefaultReturn(
+                                src/main.rs:6:10: 6:10 (#0),
+                            ),
+                            fn_decl_kind: FnDeclFlags(
+                                "ImplicitSelfKind(None)",
+                                "NoLifetimeElision",
+                            ),
+                        },
+                        span: src/main.rs:6:1: 6:10 (#0),
+                    },
+                    ident: main#0,
+                    generics: Generics {
+                        params: [],
+                        predicates: [],
+                        has_where_clause_predicates: false,
+                        where_clause_span: src/main.rs:6:10: 6:10 (#0),
+                        span: src/main.rs:6:8: 6:8 (#0),
+                    },
+                    body: BodyId {
+                        hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).49),
+                    },
+                    has_body: true,
+                },
+                span: src/main.rs:6:1: 10:2 (#0),
+                vis_span: src/main.rs:6:1: 6:1 (#0),
+                eii: false,
+            },
+        ),
+    },
+    parents: [
+        (0, 4294967040),
+        (1, 49),
+        (2, 1),
+        (3, 6),
+        (4, 3),
+        (5, 3),
+        (6, 2),
+        (7, 6),
+        (8, 48),
+        (9, 8),
+        (10, 47),
+        (11, 10),
+        (12, 11),
+        (13, 11),
+        (14, 11),
+        (15, 10),
+        (16, 21),
+        (17, 19),
+        (18, 17),
+        (19, 20),
+        (20, 21),
+        (21, 22),
+        (22, 46),
+        (23, 24),
+        (24, 25),
+        (25, 30),
+        (26, 27),
+        (27, 29),
+        (28, 29),
+        (29, 30),
+        (30, 31),
+        (31, 33),
+        (32, 33),
+        (33, 34),
+        (34, 46),
+        (35, 36),
+        (36, 42),
+        (37, 43),
+        (38, 39),
+        (39, 41),
+        (40, 41),
+        (41, 43),
+        (42, 43),
+        (43, 44),
+        (44, 45),
+        (45, 46),
+        (46, 15),
+        (47, 9),
+        (48, 1),
+        (49, 0),
+    ],
+    bodies: {
+        49: Body {
+            params: [],
+            value: Expr {
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).49),
+                kind: Block(
+                    Block {
+                        stmts: [
+                            Stmt {
+                                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).2),
+                                kind: Let(
+                                    LetStmt {
+                                        super_: None,
+                                        pat: Pat {
+                                            hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).7),
+                                            kind: Binding(
+                                                BindingMode(
+                                                    No,
+                                                    Not,
+                                                ),
+                                                HirId(DefId(0:6 ~ code2test[6c4d]::main).7),
+                                                ans#0,
+                                                None,
+                                            ),
+                                            span: src/main.rs:7:9: 7:12 (#0),
+                                            default_binding_modes: true,
+                                        },
+                                        ty: None,
+                                        init: Some(
+                                            Expr {
+                                                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).3),
+                                                kind: Binary(
+                                                    Spanned {
+                                                        node: Add,
+                                                        span: src/main.rs:7:17: 7:18 (#0),
+                                                    },
+                                                    Expr {
+                                                        hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).4),
+                                                        kind: Lit(
+                                                            Spanned {
+                                                                node: Int(
+                                                                    Pu128(
+                                                                        41,
+                                                                    ),
+                                                                    Unsuffixed,
+                                                                ),
+                                                                span: src/main.rs:7:15: 7:17 (#0),
+                                                            },
+                                                        ),
+                                                        span: src/main.rs:7:15: 7:17 (#0),
+                                                    },
+                                                    Expr {
+                                                        hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).5),
+                                                        kind: Lit(
+                                                            Spanned {
+                                                                node: Int(
+                                                                    Pu128(
+                                                                        1,
+                                                                    ),
+                                                                    Unsuffixed,
+                                                                ),
+                                                                span: src/main.rs:7:18: 7:19 (#0),
+                                                            },
+                                                        ),
+                                                        span: src/main.rs:7:18: 7:19 (#0),
+                                                    },
+                                                ),
+                                                span: src/main.rs:7:15: 7:19 (#0),
+                                            },
+                                        ),
+                                        els: None,
+                                        hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).6),
+                                        span: src/main.rs:7:5: 7:20 (#0),
+                                        source: Normal,
+                                    },
+                                ),
+                                span: src/main.rs:7:5: 7:20 (#0),
+                            },
+                            Stmt {
+                                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).48),
+                                kind: Semi(
+                                    Expr {
+                                        hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).8),
+                                        kind: Block(
+                                            Block {
+                                                stmts: [
+                                                    Stmt {
+                                                        hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).47),
+                                                        kind: Semi(
+                                                            Expr {
+                                                                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).10),
+                                                                kind: Call(
+                                                                    Expr {
+                                                                        hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).11),
+                                                                        kind: Path(
+                                                                            Resolved(
+                                                                                None,
+                                                                                Path {
+                                                                                    span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:9: 148:27 (#4),
+                                                                                    res: Def(
+                                                                                        Fn,
+                                                                                        DefId(1:3408 ~ std[7996]::io::stdio::_print),
+                                                                                    ),
+                                                                                    segments: [
+                                                                                        PathSegment {
+                                                                                            ident: $crate#4,
+                                                                                            hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).12),
+                                                                                            res: Def(
+                                                                                                Mod,
+                                                                                                DefId(1:0 ~ std[7996]),
+                                                                                            ),
+                                                                                            args: None,
+                                                                                            infer_args: true,
+                                                                                            delegation_child_segment: false,
+                                                                                        },
+                                                                                        PathSegment {
+                                                                                            ident: io#4,
+                                                                                            hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).13),
+                                                                                            res: Def(
+                                                                                                Mod,
+                                                                                                DefId(1:3048 ~ std[7996]::io),
+                                                                                            ),
+                                                                                            args: None,
+                                                                                            infer_args: true,
+                                                                                            delegation_child_segment: false,
+                                                                                        },
+                                                                                        PathSegment {
+                                                                                            ident: _print#4,
+                                                                                            hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).14),
+                                                                                            res: Def(
+                                                                                                Fn,
+                                                                                                DefId(1:3408 ~ std[7996]::io::stdio::_print),
+                                                                                            ),
+                                                                                            args: None,
+                                                                                            infer_args: true,
+                                                                                            delegation_child_segment: false,
+                                                                                        },
+                                                                                    ],
+                                                                                },
+                                                                            ),
+                                                                        ),
+                                                                        span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:9: 148:27 (#4),
+                                                                    },
+                                                                    [
+                                                                        Expr {
+                                                                            hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).15),
+                                                                            kind: Block(
+                                                                                Block {
+                                                                                    stmts: [
+                                                                                        Stmt {
+                                                                                            hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).22),
+                                                                                            kind: Let(
+                                                                                                LetStmt {
+                                                                                                    super_: Some(
+                                                                                                        /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                                    ),
+                                                                                                    pat: Pat {
+                                                                                                        hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).16),
+                                                                                                        kind: Binding(
+                                                                                                            BindingMode(
+                                                                                                                No,
+                                                                                                                Not,
+                                                                                                            ),
+                                                                                                            HirId(DefId(0:6 ~ code2test[6c4d]::main).16),
+                                                                                                            args#11,
+                                                                                                            None,
+                                                                                                        ),
+                                                                                                        span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                                        default_binding_modes: true,
+                                                                                                    },
+                                                                                                    ty: None,
+                                                                                                    init: Some(
+                                                                                                        Expr {
+                                                                                                            hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).20),
+                                                                                                            kind: Tup(
+                                                                                                                [
+                                                                                                                    Expr {
+                                                                                                                        hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).19),
+                                                                                                                        kind: AddrOf(
+                                                                                                                            Ref,
+                                                                                                                            Not,
+                                                                                                                            Expr {
+                                                                                                                                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).17),
+                                                                                                                                kind: Path(
+                                                                                                                                    Resolved(
+                                                                                                                                        None,
+                                                                                                                                        Path {
+                                                                                                                                            span: src/main.rs:9:29: 9:32 (#0),
+                                                                                                                                            res: Local(
+                                                                                                                                                HirId(DefId(0:6 ~ code2test[6c4d]::main).7),
+                                                                                                                                            ),
+                                                                                                                                            segments: [
+                                                                                                                                                PathSegment {
+                                                                                                                                                    ident: ans#0,
+                                                                                                                                                    hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).18),
+                                                                                                                                                    res: Local(
+                                                                                                                                                        HirId(DefId(0:6 ~ code2test[6c4d]::main).7),
+                                                                                                                                                    ),
+                                                                                                                                                    args: None,
+                                                                                                                                                    infer_args: true,
+                                                                                                                                                    delegation_child_segment: false,
+                                                                                                                                                },
+                                                                                                                                            ],
+                                                                                                                                        },
+                                                                                                                                    ),
+                                                                                                                                ),
+                                                                                                                                span: src/main.rs:9:29: 9:32 (#0),
+                                                                                                                            },
+                                                                                                                        ),
+                                                                                                                        span: src/main.rs:9:29: 9:32 (#11),
+                                                                                                                    },
+                                                                                                                ],
+                                                                                                            ),
+                                                                                                            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                                        },
+                                                                                                    ),
+                                                                                                    els: None,
+                                                                                                    hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).21),
+                                                                                                    span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                                    source: Normal,
+                                                                                                },
+                                                                                            ),
+                                                                                            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                        },
+                                                                                        Stmt {
+                                                                                            hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).34),
+                                                                                            kind: Let(
+                                                                                                LetStmt {
+                                                                                                    super_: Some(
+                                                                                                        /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                                    ),
+                                                                                                    pat: Pat {
+                                                                                                        hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).32),
+                                                                                                        kind: Binding(
+                                                                                                            BindingMode(
+                                                                                                                No,
+                                                                                                                Not,
+                                                                                                            ),
+                                                                                                            HirId(DefId(0:6 ~ code2test[6c4d]::main).32),
+                                                                                                            args#11,
+                                                                                                            None,
+                                                                                                        ),
+                                                                                                        span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                                        default_binding_modes: true,
+                                                                                                    },
+                                                                                                    ty: None,
+                                                                                                    init: Some(
+                                                                                                        Expr {
+                                                                                                            hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).31),
+                                                                                                            kind: Array(
+                                                                                                                [
+                                                                                                                    Expr {
+                                                                                                                        hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).30),
+                                                                                                                        kind: Call(
+                                                                                                                            Expr {
+                                                                                                                                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).29),
+                                                                                                                                kind: Path(
+                                                                                                                                    TypeRelative(
+                                                                                                                                        Ty {
+                                                                                                                                            hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).27),
+                                                                                                                                            span: src/main.rs:9:28: 9:33 (#11),
+                                                                                                                                            kind: Path(
+                                                                                                                                                Resolved(
+                                                                                                                                                    None,
+                                                                                                                                                    Path {
+                                                                                                                                                        span: src/main.rs:9:28: 9:33 (#11),
+                                                                                                                                                        res: Def(
+                                                                                                                                                            Struct,
+                                                                                                                                                            DefId(2:55901 ~ core[349f]::fmt::rt::Argument),
+                                                                                                                                                        ),
+                                                                                                                                                        segments: [
+                                                                                                                                                            PathSegment {
+                                                                                                                                                                ident: format_argument#11,
+                                                                                                                                                                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).26),
+                                                                                                                                                                res: Def(
+                                                                                                                                                                    Struct,
+                                                                                                                                                                    DefId(2:55901 ~ core[349f]::fmt::rt::Argument),
+                                                                                                                                                                ),
+                                                                                                                                                                args: None,
+                                                                                                                                                                infer_args: true,
+                                                                                                                                                                delegation_child_segment: false,
+                                                                                                                                                            },
+                                                                                                                                                        ],
+                                                                                                                                                    },
+                                                                                                                                                ),
+                                                                                                                                            ),
+                                                                                                                                        },
+                                                                                                                                        PathSegment {
+                                                                                                                                            ident: new_display#11,
+                                                                                                                                            hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).28),
+                                                                                                                                            res: Err,
+                                                                                                                                            args: None,
+                                                                                                                                            infer_args: true,
+                                                                                                                                            delegation_child_segment: false,
+                                                                                                                                        },
+                                                                                                                                    ),
+                                                                                                                                ),
+                                                                                                                                span: src/main.rs:9:28: 9:33 (#11),
+                                                                                                                            },
+                                                                                                                            [
+                                                                                                                                Expr {
+                                                                                                                                    hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).25),
+                                                                                                                                    kind: Field(
+                                                                                                                                        Expr {
+                                                                                                                                            hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).24),
+                                                                                                                                            kind: Path(
+                                                                                                                                                Resolved(
+                                                                                                                                                    None,
+                                                                                                                                                    Path {
+                                                                                                                                                        span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                                                                                        res: Local(
+                                                                                                                                                            HirId(DefId(0:6 ~ code2test[6c4d]::main).16),
+                                                                                                                                                        ),
+                                                                                                                                                        segments: [
+                                                                                                                                                            PathSegment {
+                                                                                                                                                                ident: args#11,
+                                                                                                                                                                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).23),
+                                                                                                                                                                res: Local(
+                                                                                                                                                                    HirId(DefId(0:6 ~ code2test[6c4d]::main).16),
+                                                                                                                                                                ),
+                                                                                                                                                                args: None,
+                                                                                                                                                                infer_args: true,
+                                                                                                                                                                delegation_child_segment: false,
+                                                                                                                                                            },
+                                                                                                                                                        ],
+                                                                                                                                                    },
+                                                                                                                                                ),
+                                                                                                                                            ),
+                                                                                                                                            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                                                                        },
+                                                                                                                                        0#11,
+                                                                                                                                    ),
+                                                                                                                                    span: src/main.rs:9:28: 9:33 (#11),
+                                                                                                                                },
+                                                                                                                            ],
+                                                                                                                        ),
+                                                                                                                        span: src/main.rs:9:28: 9:33 (#11),
+                                                                                                                    },
+                                                                                                                ],
+                                                                                                            ),
+                                                                                                            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                                        },
+                                                                                                    ),
+                                                                                                    els: None,
+                                                                                                    hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).33),
+                                                                                                    span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                                    source: Normal,
+                                                                                                },
+                                                                                            ),
+                                                                                            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                        },
+                                                                                    ],
+                                                                                    expr: Some(
+                                                                                        Expr {
+                                                                                            hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).45),
+                                                                                            kind: Block(
+                                                                                                Block {
+                                                                                                    stmts: [],
+                                                                                                    expr: Some(
+                                                                                                        Expr {
+                                                                                                            hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).43),
+                                                                                                            kind: Call(
+                                                                                                                Expr {
+                                                                                                                    hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).41),
+                                                                                                                    kind: Path(
+                                                                                                                        TypeRelative(
+                                                                                                                            Ty {
+                                                                                                                                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).39),
+                                                                                                                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                                                                kind: Path(
+                                                                                                                                    Resolved(
+                                                                                                                                        None,
+                                                                                                                                        Path {
+                                                                                                                                            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                                                                            res: Def(
+                                                                                                                                                Struct,
+                                                                                                                                                DefId(2:55993 ~ core[349f]::fmt::Arguments),
+                                                                                                                                            ),
+                                                                                                                                            segments: [
+                                                                                                                                                PathSegment {
+                                                                                                                                                    ident: format_arguments#11,
+                                                                                                                                                    hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).38),
+                                                                                                                                                    res: Def(
+                                                                                                                                                        Struct,
+                                                                                                                                                        DefId(2:55993 ~ core[349f]::fmt::Arguments),
+                                                                                                                                                    ),
+                                                                                                                                                    args: None,
+                                                                                                                                                    infer_args: true,
+                                                                                                                                                    delegation_child_segment: false,
+                                                                                                                                                },
+                                                                                                                                            ],
+                                                                                                                                        },
+                                                                                                                                    ),
+                                                                                                                                ),
+                                                                                                                            },
+                                                                                                                            PathSegment {
+                                                                                                                                ident: new#11,
+                                                                                                                                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).40),
+                                                                                                                                res: Err,
+                                                                                                                                args: None,
+                                                                                                                                infer_args: true,
+                                                                                                                                delegation_child_segment: false,
+                                                                                                                            },
+                                                                                                                        ),
+                                                                                                                    ),
+                                                                                                                    span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                                                },
+                                                                                                                [
+                                                                                                                    Expr {
+                                                                                                                        hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).37),
+                                                                                                                        kind: Lit(
+                                                                                                                            Spanned {
+                                                                                                                                node: ByteStr(
+                                                                                                                                    [
+                                                                                                                                        13,
+                                                                                                                                        72,
+                                                                                                                                        101,
+                                                                                                                                        108,
+                                                                                                                                        108,
+                                                                                                                                        111,
+                                                                                                                                        44,
+                                                                                                                                        32,
+                                                                                                                                        119,
+                                                                                                                                        111,
+                                                                                                                                        114,
+                                                                                                                                        108,
+                                                                                                                                        100,
+                                                                                                                                        32,
+                                                                                                                                        192,
+                                                                                                                                        2,
+                                                                                                                                        33,
+                                                                                                                                        10,
+                                                                                                                                        0,
+                                                                                                                                    ],
+                                                                                                                                    Cooked,
+                                                                                                                                ),
+                                                                                                                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                                                            },
+                                                                                                                        ),
+                                                                                                                        span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                                                    },
+                                                                                                                    Expr {
+                                                                                                                        hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).42),
+                                                                                                                        kind: AddrOf(
+                                                                                                                            Ref,
+                                                                                                                            Not,
+                                                                                                                            Expr {
+                                                                                                                                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).36),
+                                                                                                                                kind: Path(
+                                                                                                                                    Resolved(
+                                                                                                                                        None,
+                                                                                                                                        Path {
+                                                                                                                                            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                                                                            res: Local(
+                                                                                                                                                HirId(DefId(0:6 ~ code2test[6c4d]::main).32),
+                                                                                                                                            ),
+                                                                                                                                            segments: [
+                                                                                                                                                PathSegment {
+                                                                                                                                                    ident: args#11,
+                                                                                                                                                    hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).35),
+                                                                                                                                                    res: Local(
+                                                                                                                                                        HirId(DefId(0:6 ~ code2test[6c4d]::main).32),
+                                                                                                                                                    ),
+                                                                                                                                                    args: None,
+                                                                                                                                                    infer_args: true,
+                                                                                                                                                    delegation_child_segment: false,
+                                                                                                                                                },
+                                                                                                                                            ],
+                                                                                                                                        },
+                                                                                                                                    ),
+                                                                                                                                ),
+                                                                                                                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                                                            },
+                                                                                                                        ),
+                                                                                                                        span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                                                    },
+                                                                                                                ],
+                                                                                                            ),
+                                                                                                            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                                        },
+                                                                                                    ),
+                                                                                                    hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).44),
+                                                                                                    rules: UnsafeBlock(
+                                                                                                        CompilerGenerated,
+                                                                                                    ),
+                                                                                                    span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                                    targeted_by_break: false,
+                                                                                                },
+                                                                                                None,
+                                                                                            ),
+                                                                                            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                        },
+                                                                                    ),
+                                                                                    hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).46),
+                                                                                    rules: DefaultBlock,
+                                                                                    span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                                                                                    targeted_by_break: false,
+                                                                                },
+                                                                                None,
+                                                                            ),
+                                                                            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#5),
+                                                                        },
+                                                                    ],
+                                                                ),
+                                                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:9: 148:62 (#4),
+                                                            },
+                                                        ),
+                                                        span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:9: 148:63 (#4),
+                                                    },
+                                                ],
+                                                expr: None,
+                                                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).9),
+                                                rules: DefaultBlock,
+                                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:147:23: 149:6 (#4),
+                                                targeted_by_break: false,
+                                            },
+                                            None,
+                                        ),
+                                        span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:147:23: 149:6 (#4),
+                                    },
+                                ),
+                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:147:23: 149:6 (#4),
+                            },
+                        ],
+                        expr: None,
+                        hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).1),
+                        rules: DefaultBlock,
+                        span: src/main.rs:6:11: 10:2 (#0),
+                        targeted_by_break: false,
+                    },
+                    None,
+                ),
+                span: src/main.rs:6:11: 10:2 (#0),
+            },
+        },
+    },
+    opt_hash: Some(
+        Fingerprint(
+            7346260815273794849,
+            16984042649342105703,
+        ),
+    ),
+}

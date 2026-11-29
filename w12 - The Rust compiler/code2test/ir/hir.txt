@@ -1,0 +1,22 @@
+extern crate std;
+#[attr = PreludeImport]
+use std::prelude::rust_2024::*;
+async fn t1(p1: u64)
+    ->
+        /*impl Trait*/ |mut _task_context: ResumeTy|
+    { let p1 = p1; { let _t = { return p1 as u32 }; _t } }
+
+fn main() {
+    let ans = 41 + 1;
+
+    {
+        ::std::io::_print({
+                super let args = (&ans,);
+                super let args = [format_argument::new_display(args.0)];
+                unsafe {
+                    format_arguments::new(b"\rHello, world \xc0\x02!\n\x00",
+                        &args)
+                }
+            });
+    };
+}

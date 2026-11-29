@@ -1,0 +1,941 @@
+DefId(0:3 ~ code2test[6c4d]::t1):
+params: [
+    Param {
+        ty: u64
+        ty_span: Some(src/main.rs:2:17: 2:20 (#0))
+        self_kind: None
+        hir_id: Some(HirId(DefId(0:3 ~ code2test[6c4d]::t1).1))
+        param: Some( 
+            Pat {
+                ty: u64
+                span: src/main.rs:2:13: 2:15 (#6)
+                kind: PatKind {
+                    Binding {
+                        name: "p1"
+                        mode: BindingMode(No, Not)
+                        var: LocalVarId(HirId(DefId(0:3 ~ code2test[6c4d]::t1).3))
+                        ty: u64
+                        is_primary: true
+                        is_shorthand: false
+                        subpattern: None
+                    }
+                }
+            }
+        )
+    }
+]
+body:
+    Expr {
+        ty: Coroutine(DefId(0:5 ~ code2test[6c4d]::t1::{closure#0}), [(), std::future::ResumeTy, (), u32, (u64,)])
+        temp_scope_id: 23
+        span: src/main.rs:2:28: 4:2 (#0)
+        kind: 
+            Scope {
+                region_scope: Node(23)
+                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).23)
+                value:
+                    Expr {
+                        ty: Coroutine(DefId(0:5 ~ code2test[6c4d]::t1::{closure#0}), [(), std::future::ResumeTy, (), u32, (u64,)])
+                        temp_scope_id: 23
+                        span: src/main.rs:2:28: 4:2 (#0)
+                        kind: 
+                            Closure {
+                                closure_expr:
+                                    ClosureExpr {
+                                        closure_id: DefId(0:5 ~ code2test[6c4d]::t1::{closure#0})
+                                        args: Coroutine([(), std::future::ResumeTy, (), u32, (u64,)])
+                                        upvars: [
+                                            Expr {
+                                                ty: u64
+                                                temp_scope_id: 23
+                                                span: src/main.rs:2:28: 4:2 (#0)
+                                                kind: 
+                                                    VarRef {
+                                                        id: LocalVarId(HirId(DefId(0:3 ~ code2test[6c4d]::t1).3))
+                                                    }
+                                            }
+                                        ,
+                                        ]
+                                        movability: Some(Static)
+                                        fake_reads: [
+                                            (
+                                                Expr {
+                                                    ty: u64
+                                                    temp_scope_id: 23
+                                                    span: src/main.rs:2:28: 4:2 (#0)
+                                                    kind: 
+                                                        VarRef {
+                                                            id: LocalVarId(HirId(DefId(0:3 ~ code2test[6c4d]::t1).3))
+                                                        }
+                                                }
+                                            ,
+                                                cause: ForLet(Some(DefId(0:5 ~ code2test[6c4d]::t1::{closure#0})))
+                                            ,
+                                                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).5)
+                                            ),
+                                        ]
+                                    }
+                            }
+                    }
+            }
+    }
+
+
+DefId(0:5 ~ code2test[6c4d]::t1::{closure#0}):
+params: [
+    Param {
+        ty: Coroutine(DefId(0:5 ~ code2test[6c4d]::t1::{closure#0}), [(), std::future::ResumeTy, (), u32, (u64,)])
+        ty_span: None
+        self_kind: None
+        hir_id: None
+        param: None
+    }
+    Param {
+        ty: std::future::ResumeTy
+        ty_span: Some(src/main.rs:2:28: 4:2 (#7))
+        self_kind: None
+        hir_id: Some(HirId(DefId(0:3 ~ code2test[6c4d]::t1).11))
+        param: Some( 
+            Pat {
+                ty: std::future::ResumeTy
+                span: src/main.rs:2:28: 4:2 (#0)
+                kind: PatKind {
+                    Binding {
+                        name: "_task_context"
+                        mode: BindingMode(No, Mut)
+                        var: LocalVarId(HirId(DefId(0:3 ~ code2test[6c4d]::t1).10))
+                        ty: std::future::ResumeTy
+                        is_primary: true
+                        is_shorthand: false
+                        subpattern: None
+                    }
+                }
+            }
+        )
+    }
+]
+body:
+    Expr {
+        ty: u32
+        temp_scope_id: 22
+        span: src/main.rs:2:28: 4:2 (#8)
+        kind: 
+            Scope {
+                region_scope: Node(22)
+                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).22)
+                value:
+                    Expr {
+                        ty: u32
+                        temp_scope_id: 22
+                        span: src/main.rs:2:28: 4:2 (#8)
+                        kind: 
+                            Block {
+                                targeted_by_break: false
+                                span: src/main.rs:2:28: 4:2 (#8)
+                                region_scope: Node(21)
+                                safety_mode: Safe
+                                stmts: [
+                                    Stmt {
+                                        kind: Let {
+                                            remainder_scope: Remainder { block: 21, first_statement_index: 0}
+                                            init_scope: Node(7)
+                                            pattern: 
+                                                Pat {
+                                                    ty: u64
+                                                    span: src/main.rs:2:13: 2:15 (#0)
+                                                    kind: PatKind {
+                                                        Binding {
+                                                            name: "p1"
+                                                            mode: BindingMode(No, Not)
+                                                            var: LocalVarId(HirId(DefId(0:3 ~ code2test[6c4d]::t1).2))
+                                                            ty: u64
+                                                            is_primary: true
+                                                            is_shorthand: false
+                                                            subpattern: None
+                                                        }
+                                                    }
+                                                }
+                                            ,
+                                            initializer: Some(
+                                                Expr {
+                                                    ty: u64
+                                                    temp_scope_id: 5
+                                                    span: src/main.rs:2:13: 2:15 (#6)
+                                                    kind: 
+                                                        Scope {
+                                                            region_scope: Node(5)
+                                                            hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).5)
+                                                            value:
+                                                                Expr {
+                                                                    ty: u64
+                                                                    temp_scope_id: 5
+                                                                    span: src/main.rs:2:13: 2:15 (#6)
+                                                                    kind: 
+                                                                        UpvarRef {
+                                                                            closure_def_id: DefId(0:5 ~ code2test[6c4d]::t1::{closure#0})
+                                                                            var_hir_id: LocalVarId(HirId(DefId(0:3 ~ code2test[6c4d]::t1).3))
+                                                                        }
+                                                                }
+                                                        }
+                                                }
+                                            )
+                                            else_block: None
+                                            hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).6)
+                                            span: src/main.rs:2:13: 2:15 (#6)
+                                        }
+                                    }
+                                ]
+                                expr:
+                                    Expr {
+                                        ty: u32
+                                        temp_scope_id: 20
+                                        span: src/main.rs:2:28: 4:2 (#8)
+                                        kind: 
+                                            Scope {
+                                                region_scope: Node(20)
+                                                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).20)
+                                                value:
+                                                    Expr {
+                                                        ty: u32
+                                                        temp_scope_id: 20
+                                                        span: src/main.rs:2:28: 4:2 (#8)
+                                                        kind: 
+                                                            ValueExpr {
+                                                                source:
+                                                                    Expr {
+                                                                        ty: u32
+                                                                        temp_scope_id: 19
+                                                                        span: src/main.rs:2:28: 4:2 (#0)
+                                                                        kind: 
+                                                                            Scope {
+                                                                                region_scope: Node(19)
+                                                                                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).19)
+                                                                                value:
+                                                                                    Expr {
+                                                                                        ty: u32
+                                                                                        temp_scope_id: 19
+                                                                                        span: src/main.rs:2:28: 4:2 (#0)
+                                                                                        kind: 
+                                                                                            Block {
+                                                                                                targeted_by_break: false
+                                                                                                span: src/main.rs:2:28: 4:2 (#0)
+                                                                                                region_scope: Node(12)
+                                                                                                safety_mode: Safe
+                                                                                                stmts: []
+                                                                                                expr:
+                                                                                                    Expr {
+                                                                                                        ty: u32
+                                                                                                        temp_scope_id: 13
+                                                                                                        span: src/main.rs:3:5: 3:21 (#0)
+                                                                                                        kind: 
+                                                                                                            Scope {
+                                                                                                                region_scope: Node(13)
+                                                                                                                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).13)
+                                                                                                                value:
+                                                                                                                    Expr {
+                                                                                                                        ty: u32
+                                                                                                                        temp_scope_id: 13
+                                                                                                                        span: src/main.rs:3:5: 3:21 (#0)
+                                                                                                                        kind: 
+                                                                                                                            NeverToAny {
+                                                                                                                                source:
+                                                                                                                                    Expr {
+                                                                                                                                        ty: !
+                                                                                                                                        temp_scope_id: 13
+                                                                                                                                        span: src/main.rs:3:5: 3:21 (#0)
+                                                                                                                                        kind: 
+                                                                                                                                            Return {
+                                                                                                                                                value:
+                                                                                                                                                    Expr {
+                                                                                                                                                        ty: u32
+                                                                                                                                                        temp_scope_id: 14
+                                                                                                                                                        span: src/main.rs:3:12: 3:21 (#0)
+                                                                                                                                                        kind: 
+                                                                                                                                                            Scope {
+                                                                                                                                                                region_scope: Node(14)
+                                                                                                                                                                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).14)
+                                                                                                                                                                value:
+                                                                                                                                                                    Expr {
+                                                                                                                                                                        ty: u32
+                                                                                                                                                                        temp_scope_id: 14
+                                                                                                                                                                        span: src/main.rs:3:12: 3:21 (#0)
+                                                                                                                                                                        kind: 
+                                                                                                                                                                            Cast {
+                                                                                                                                                                                source:
+                                                                                                                                                                                    Expr {
+                                                                                                                                                                                        ty: u64
+                                                                                                                                                                                        temp_scope_id: 15
+                                                                                                                                                                                        span: src/main.rs:3:12: 3:14 (#0)
+                                                                                                                                                                                        kind: 
+                                                                                                                                                                                            Scope {
+                                                                                                                                                                                                region_scope: Node(15)
+                                                                                                                                                                                                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).15)
+                                                                                                                                                                                                value:
+                                                                                                                                                                                                    Expr {
+                                                                                                                                                                                                        ty: u64
+                                                                                                                                                                                                        temp_scope_id: 15
+                                                                                                                                                                                                        span: src/main.rs:3:12: 3:14 (#0)
+                                                                                                                                                                                                        kind: 
+                                                                                                                                                                                                            VarRef {
+                                                                                                                                                                                                                id: LocalVarId(HirId(DefId(0:3 ~ code2test[6c4d]::t1).2))
+                                                                                                                                                                                                            }
+                                                                                                                                                                                                    }
+                                                                                                                                                                                            }
+                                                                                                                                                                                    }
+                                                                                                                                                                            }
+                                                                                                                                                                    }
+                                                                                                                                                            }
+                                                                                                                                                    }
+                                                                                                                                            }
+                                                                                                                                    }
+                                                                                                                            }
+                                                                                                                    }
+                                                                                                            }
+                                                                                                    }
+                                                                                            }
+                                                                                    }
+                                                                            }
+                                                                    }
+                                                            }
+                                                    }
+                                            }
+                                    }
+                            }
+                    }
+            }
+    }
+
+
+DefId(0:6 ~ code2test[6c4d]::main):
+params: [
+]
+body:
+    Expr {
+        ty: ()
+        temp_scope_id: 49
+        span: src/main.rs:6:11: 10:2 (#0)
+        kind: 
+            Scope {
+                region_scope: Node(49)
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).49)
+                value:
+                    Expr {
+                        ty: ()
+                        temp_scope_id: 49
+                        span: src/main.rs:6:11: 10:2 (#0)
+                        kind: 
+                            Block {
+                                targeted_by_break: false
+                                span: src/main.rs:6:11: 10:2 (#0)
+                                region_scope: Node(1)
+                                safety_mode: Safe
+                                stmts: [
+                                    Stmt {
+                                        kind: Let {
+                                            remainder_scope: Remainder { block: 1, first_statement_index: 0}
+                                            init_scope: Node(2)
+                                            pattern: 
+                                                Pat {
+                                                    ty: i32
+                                                    span: src/main.rs:7:9: 7:12 (#0)
+                                                    kind: PatKind {
+                                                        Binding {
+                                                            name: "ans"
+                                                            mode: BindingMode(No, Not)
+                                                            var: LocalVarId(HirId(DefId(0:6 ~ code2test[6c4d]::main).7))
+                                                            ty: i32
+                                                            is_primary: true
+                                                            is_shorthand: false
+                                                            subpattern: None
+                                                        }
+                                                    }
+                                                }
+                                            ,
+                                            initializer: Some(
+                                                Expr {
+                                                    ty: i32
+                                                    temp_scope_id: 3
+                                                    span: src/main.rs:7:15: 7:19 (#0)
+                                                    kind: 
+                                                        Scope {
+                                                            region_scope: Node(3)
+                                                            hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).3)
+                                                            value:
+                                                                Expr {
+                                                                    ty: i32
+                                                                    temp_scope_id: 3
+                                                                    span: src/main.rs:7:15: 7:19 (#0)
+                                                                    kind: 
+                                                                        Binary {
+                                                                            op: Add
+                                                                            lhs:
+                                                                                Expr {
+                                                                                    ty: i32
+                                                                                    temp_scope_id: 4
+                                                                                    span: src/main.rs:7:15: 7:17 (#0)
+                                                                                    kind: 
+                                                                                        Scope {
+                                                                                            region_scope: Node(4)
+                                                                                            hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).4)
+                                                                                            value:
+                                                                                                Expr {
+                                                                                                    ty: i32
+                                                                                                    temp_scope_id: 4
+                                                                                                    span: src/main.rs:7:15: 7:17 (#0)
+                                                                                                    kind: 
+                                                                                                        Literal( lit: Spanned { node: Int(Pu128(41), Unsuffixed), span: src/main.rs:7:15: 7:17 (#0) }, neg: false)
+
+                                                                                                }
+                                                                                        }
+                                                                                }
+                                                                            rhs:
+                                                                                Expr {
+                                                                                    ty: i32
+                                                                                    temp_scope_id: 5
+                                                                                    span: src/main.rs:7:18: 7:19 (#0)
+                                                                                    kind: 
+                                                                                        Scope {
+                                                                                            region_scope: Node(5)
+                                                                                            hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).5)
+                                                                                            value:
+                                                                                                Expr {
+                                                                                                    ty: i32
+                                                                                                    temp_scope_id: 5
+                                                                                                    span: src/main.rs:7:18: 7:19 (#0)
+                                                                                                    kind: 
+                                                                                                        Literal( lit: Spanned { node: Int(Pu128(1), Unsuffixed), span: src/main.rs:7:18: 7:19 (#0) }, neg: false)
+
+                                                                                                }
+                                                                                        }
+                                                                                }
+                                                                        }
+                                                                }
+                                                        }
+                                                }
+                                            )
+                                            else_block: None
+                                            hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).6)
+                                            span: src/main.rs:7:5: 7:19 (#0)
+                                        }
+                                    }
+                                    Stmt {
+                                        kind: Expr {
+                                            scope: Node(48)
+                                            expr:
+                                                Expr {
+                                                    ty: ()
+                                                    temp_scope_id: 8
+                                                    span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:147:23: 149:6 (#4)
+                                                    kind: 
+                                                        Scope {
+                                                            region_scope: Node(8)
+                                                            hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).8)
+                                                            value:
+                                                                Expr {
+                                                                    ty: ()
+                                                                    temp_scope_id: 8
+                                                                    span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:147:23: 149:6 (#4)
+                                                                    kind: 
+                                                                        Block {
+                                                                            targeted_by_break: false
+                                                                            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:147:23: 149:6 (#4)
+                                                                            region_scope: Node(9)
+                                                                            safety_mode: Safe
+                                                                            stmts: [
+                                                                                Stmt {
+                                                                                    kind: Expr {
+                                                                                        scope: Node(47)
+                                                                                        expr:
+                                                                                            Expr {
+                                                                                                ty: ()
+                                                                                                temp_scope_id: 10
+                                                                                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:9: 148:62 (#4)
+                                                                                                kind: 
+                                                                                                    Scope {
+                                                                                                        region_scope: Node(10)
+                                                                                                        hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).10)
+                                                                                                        value:
+                                                                                                            Expr {
+                                                                                                                ty: ()
+                                                                                                                temp_scope_id: 10
+                                                                                                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:9: 148:62 (#4)
+                                                                                                                kind: 
+                                                                                                                    Call {
+                                                                                                                        ty: FnDef(DefId(1:3408 ~ std[7996]::io::stdio::_print), Binder { value: [], bound_vars: [Region(BrNamed(DefId(1:14784 ~ std[7996]::io::stdio::_print::'_)))] })
+                                                                                                                        from_hir_call: true
+                                                                                                                        fn_span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:9: 148:62 (#4)
+                                                                                                                        fun:
+                                                                                                                            Expr {
+                                                                                                                                ty: FnDef(DefId(1:3408 ~ std[7996]::io::stdio::_print), Binder { value: [], bound_vars: [Region(BrNamed(DefId(1:14784 ~ std[7996]::io::stdio::_print::'_)))] })
+                                                                                                                                temp_scope_id: 11
+                                                                                                                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:9: 148:27 (#4)
+                                                                                                                                kind: 
+                                                                                                                                    Scope {
+                                                                                                                                        region_scope: Node(11)
+                                                                                                                                        hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).11)
+                                                                                                                                        value:
+                                                                                                                                            Expr {
+                                                                                                                                                ty: FnDef(DefId(1:3408 ~ std[7996]::io::stdio::_print), Binder { value: [], bound_vars: [Region(BrNamed(DefId(1:14784 ~ std[7996]::io::stdio::_print::'_)))] })
+                                                                                                                                                temp_scope_id: 11
+                                                                                                                                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:9: 148:27 (#4)
+                                                                                                                                                kind: 
+                                                                                                                                                    ZstLiteral(user_ty: None)
+                                                                                                                                            }
+                                                                                                                                    }
+                                                                                                                            }
+                                                                                                                        args: [
+                                                                                                                            Expr {
+                                                                                                                                ty: std::fmt::Arguments<'{erased}>
+                                                                                                                                temp_scope_id: 15
+                                                                                                                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#5)
+                                                                                                                                kind: 
+                                                                                                                                    Scope {
+                                                                                                                                        region_scope: Node(15)
+                                                                                                                                        hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).15)
+                                                                                                                                        value:
+                                                                                                                                            Expr {
+                                                                                                                                                ty: std::fmt::Arguments<'{erased}>
+                                                                                                                                                temp_scope_id: 15
+                                                                                                                                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#5)
+                                                                                                                                                kind: 
+                                                                                                                                                    Block {
+                                                                                                                                                        targeted_by_break: false
+                                                                                                                                                        span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                        region_scope: Node(46)
+                                                                                                                                                        safety_mode: Safe
+                                                                                                                                                        stmts: [
+                                                                                                                                                            Stmt {
+                                                                                                                                                                kind: Let {
+                                                                                                                                                                    remainder_scope: Remainder { block: 46, first_statement_index: 0}
+                                                                                                                                                                    init_scope: Node(22)
+                                                                                                                                                                    pattern: 
+                                                                                                                                                                        Pat {
+                                                                                                                                                                            ty: (&'{erased} i32,)
+                                                                                                                                                                            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                            kind: PatKind {
+                                                                                                                                                                                Binding {
+                                                                                                                                                                                    name: "args"
+                                                                                                                                                                                    mode: BindingMode(No, Not)
+                                                                                                                                                                                    var: LocalVarId(HirId(DefId(0:6 ~ code2test[6c4d]::main).16))
+                                                                                                                                                                                    ty: (&'{erased} i32,)
+                                                                                                                                                                                    is_primary: true
+                                                                                                                                                                                    is_shorthand: false
+                                                                                                                                                                                    subpattern: None
+                                                                                                                                                                                }
+                                                                                                                                                                            }
+                                                                                                                                                                        }
+                                                                                                                                                                    ,
+                                                                                                                                                                    initializer: Some(
+                                                                                                                                                                        Expr {
+                                                                                                                                                                            ty: (&'{erased} i32,)
+                                                                                                                                                                            temp_scope_id: 20
+                                                                                                                                                                            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                            kind: 
+                                                                                                                                                                                Scope {
+                                                                                                                                                                                    region_scope: Node(20)
+                                                                                                                                                                                    hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).20)
+                                                                                                                                                                                    value:
+                                                                                                                                                                                        Expr {
+                                                                                                                                                                                            ty: (&'{erased} i32,)
+                                                                                                                                                                                            temp_scope_id: 20
+                                                                                                                                                                                            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                                            kind: 
+                                                                                                                                                                                                Tuple {
+                                                                                                                                                                                                    fields: [
+                                                                                                                                                                                                        Expr {
+                                                                                                                                                                                                            ty: &'{erased} i32
+                                                                                                                                                                                                            temp_scope_id: 19
+                                                                                                                                                                                                            span: src/main.rs:9:29: 9:32 (#11)
+                                                                                                                                                                                                            kind: 
+                                                                                                                                                                                                                Scope {
+                                                                                                                                                                                                                    region_scope: Node(19)
+                                                                                                                                                                                                                    hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).19)
+                                                                                                                                                                                                                    value:
+                                                                                                                                                                                                                        Expr {
+                                                                                                                                                                                                                            ty: &'{erased} i32
+                                                                                                                                                                                                                            temp_scope_id: 19
+                                                                                                                                                                                                                            span: src/main.rs:9:29: 9:32 (#11)
+                                                                                                                                                                                                                            kind: 
+                                                                                                                                                                                                                                Borrow (
+                                                                                                                                                                                                                                    borrow_kind: Shared
+                                                                                                                                                                                                                                    arg:
+                                                                                                                                                                                                                                        Expr {
+                                                                                                                                                                                                                                            ty: i32
+                                                                                                                                                                                                                                            temp_scope_id: 17
+                                                                                                                                                                                                                                            span: src/main.rs:9:29: 9:32 (#0)
+                                                                                                                                                                                                                                            kind: 
+                                                                                                                                                                                                                                                Scope {
+                                                                                                                                                                                                                                                    region_scope: Node(17)
+                                                                                                                                                                                                                                                    hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).17)
+                                                                                                                                                                                                                                                    value:
+                                                                                                                                                                                                                                                        Expr {
+                                                                                                                                                                                                                                                            ty: i32
+                                                                                                                                                                                                                                                            temp_scope_id: 17
+                                                                                                                                                                                                                                                            span: src/main.rs:9:29: 9:32 (#0)
+                                                                                                                                                                                                                                                            kind: 
+                                                                                                                                                                                                                                                                VarRef {
+                                                                                                                                                                                                                                                                    id: LocalVarId(HirId(DefId(0:6 ~ code2test[6c4d]::main).7))
+                                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                                )
+                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                }
+                                                                                                                                                                                                        }
+                                                                                                                                                                                                    ]
+                                                                                                                                                                                                }
+                                                                                                                                                                                        }
+                                                                                                                                                                                }
+                                                                                                                                                                        }
+                                                                                                                                                                    )
+                                                                                                                                                                    else_block: None
+                                                                                                                                                                    hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).21)
+                                                                                                                                                                    span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                }
+                                                                                                                                                            }
+                                                                                                                                                            Stmt {
+                                                                                                                                                                kind: Let {
+                                                                                                                                                                    remainder_scope: Remainder { block: 46, first_statement_index: 1}
+                                                                                                                                                                    init_scope: Node(34)
+                                                                                                                                                                    pattern: 
+                                                                                                                                                                        Pat {
+                                                                                                                                                                            ty: [core::fmt::rt::Argument<'{erased}>; 1_usize]
+                                                                                                                                                                            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                            kind: PatKind {
+                                                                                                                                                                                Binding {
+                                                                                                                                                                                    name: "args"
+                                                                                                                                                                                    mode: BindingMode(No, Not)
+                                                                                                                                                                                    var: LocalVarId(HirId(DefId(0:6 ~ code2test[6c4d]::main).32))
+                                                                                                                                                                                    ty: [core::fmt::rt::Argument<'{erased}>; 1_usize]
+                                                                                                                                                                                    is_primary: true
+                                                                                                                                                                                    is_shorthand: false
+                                                                                                                                                                                    subpattern: None
+                                                                                                                                                                                }
+                                                                                                                                                                            }
+                                                                                                                                                                        }
+                                                                                                                                                                    ,
+                                                                                                                                                                    initializer: Some(
+                                                                                                                                                                        Expr {
+                                                                                                                                                                            ty: [core::fmt::rt::Argument<'{erased}>; 1_usize]
+                                                                                                                                                                            temp_scope_id: 31
+                                                                                                                                                                            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                            kind: 
+                                                                                                                                                                                Scope {
+                                                                                                                                                                                    region_scope: Node(31)
+                                                                                                                                                                                    hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).31)
+                                                                                                                                                                                    value:
+                                                                                                                                                                                        Expr {
+                                                                                                                                                                                            ty: [core::fmt::rt::Argument<'{erased}>; 1_usize]
+                                                                                                                                                                                            temp_scope_id: 31
+                                                                                                                                                                                            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                                            kind: 
+                                                                                                                                                                                                Array {
+                                                                                                                                                                                                    fields: [
+                                                                                                                                                                                                        Expr {
+                                                                                                                                                                                                            ty: core::fmt::rt::Argument<'{erased}>
+                                                                                                                                                                                                            temp_scope_id: 30
+                                                                                                                                                                                                            span: src/main.rs:9:28: 9:33 (#11)
+                                                                                                                                                                                                            kind: 
+                                                                                                                                                                                                                Scope {
+                                                                                                                                                                                                                    region_scope: Node(30)
+                                                                                                                                                                                                                    hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).30)
+                                                                                                                                                                                                                    value:
+                                                                                                                                                                                                                        Expr {
+                                                                                                                                                                                                                            ty: core::fmt::rt::Argument<'{erased}>
+                                                                                                                                                                                                                            temp_scope_id: 30
+                                                                                                                                                                                                                            span: src/main.rs:9:28: 9:33 (#11)
+                                                                                                                                                                                                                            kind: 
+                                                                                                                                                                                                                                Call {
+                                                                                                                                                                                                                                    ty: FnDef(DefId(2:13846 ~ core[349f]::fmt::rt::{impl#0}::new_display), Binder { value: ['{erased}, i32], bound_vars: [Region(BrNamed(DefId(2:79266 ~ core[349f]::fmt::rt::{impl#0}::new_display::'_#3)))] })
+                                                                                                                                                                                                                                    from_hir_call: true
+                                                                                                                                                                                                                                    fn_span: src/main.rs:9:28: 9:33 (#11)
+                                                                                                                                                                                                                                    fun:
+                                                                                                                                                                                                                                        Expr {
+                                                                                                                                                                                                                                            ty: FnDef(DefId(2:13846 ~ core[349f]::fmt::rt::{impl#0}::new_display), Binder { value: ['{erased}, i32], bound_vars: [Region(BrNamed(DefId(2:79266 ~ core[349f]::fmt::rt::{impl#0}::new_display::'_#3)))] })
+                                                                                                                                                                                                                                            temp_scope_id: 29
+                                                                                                                                                                                                                                            span: src/main.rs:9:28: 9:33 (#11)
+                                                                                                                                                                                                                                            kind: 
+                                                                                                                                                                                                                                                Scope {
+                                                                                                                                                                                                                                                    region_scope: Node(29)
+                                                                                                                                                                                                                                                    hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).29)
+                                                                                                                                                                                                                                                    value:
+                                                                                                                                                                                                                                                        Expr {
+                                                                                                                                                                                                                                                            ty: FnDef(DefId(2:13846 ~ core[349f]::fmt::rt::{impl#0}::new_display), Binder { value: ['{erased}, i32], bound_vars: [Region(BrNamed(DefId(2:79266 ~ core[349f]::fmt::rt::{impl#0}::new_display::'_#3)))] })
+                                                                                                                                                                                                                                                            temp_scope_id: 29
+                                                                                                                                                                                                                                                            span: src/main.rs:9:28: 9:33 (#11)
+                                                                                                                                                                                                                                                            kind: 
+                                                                                                                                                                                                                                                                ZstLiteral(user_ty: Some(Canonical { value: UserType { kind: TypeOf(DefId(2:13846 ~ core[349f]::fmt::rt::{impl#0}::new_display), UserArgs { args: ['^c_0, ^c_1], user_self_ty: Some(UserSelfTy { impl_def_id: DefId(2:13845 ~ core[349f]::fmt::rt::{impl#0}), self_ty: core::fmt::rt::Argument<'^c_2> }) }), bounds: [] }, max_universe: U0, var_kinds: [Region(U0), Ty { ui: U0, sub_root: 1 }, Region(U0)] }))
+                                                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                                    args: [
+                                                                                                                                                                                                                                        Expr {
+                                                                                                                                                                                                                                            ty: &'{erased} i32
+                                                                                                                                                                                                                                            temp_scope_id: 25
+                                                                                                                                                                                                                                            span: src/main.rs:9:28: 9:33 (#11)
+                                                                                                                                                                                                                                            kind: 
+                                                                                                                                                                                                                                                Scope {
+                                                                                                                                                                                                                                                    region_scope: Node(25)
+                                                                                                                                                                                                                                                    hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).25)
+                                                                                                                                                                                                                                                    value:
+                                                                                                                                                                                                                                                        Expr {
+                                                                                                                                                                                                                                                            ty: &'{erased} i32
+                                                                                                                                                                                                                                                            temp_scope_id: 25
+                                                                                                                                                                                                                                                            span: src/main.rs:9:28: 9:33 (#11)
+                                                                                                                                                                                                                                                            kind: 
+                                                                                                                                                                                                                                                                Borrow (
+                                                                                                                                                                                                                                                                    borrow_kind: Shared
+                                                                                                                                                                                                                                                                    arg:
+                                                                                                                                                                                                                                                                        Expr {
+                                                                                                                                                                                                                                                                            ty: i32
+                                                                                                                                                                                                                                                                            temp_scope_id: 25
+                                                                                                                                                                                                                                                                            span: src/main.rs:9:28: 9:33 (#11)
+                                                                                                                                                                                                                                                                            kind: 
+                                                                                                                                                                                                                                                                                Deref {
+                                                                                                                                                                                                                                                                                    Expr {
+                                                                                                                                                                                                                                                                                        ty: &'{erased} i32
+                                                                                                                                                                                                                                                                                        temp_scope_id: 25
+                                                                                                                                                                                                                                                                                        span: src/main.rs:9:28: 9:33 (#11)
+                                                                                                                                                                                                                                                                                        kind: 
+                                                                                                                                                                                                                                                                                            Field {
+                                                                                                                                                                                                                                                                                                variant_index: 0
+                                                                                                                                                                                                                                                                                                name: 0
+                                                                                                                                                                                                                                                                                                lhs:
+                                                                                                                                                                                                                                                                                                    Expr {
+                                                                                                                                                                                                                                                                                                        ty: (&'{erased} i32,)
+                                                                                                                                                                                                                                                                                                        temp_scope_id: 24
+                                                                                                                                                                                                                                                                                                        span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                                                                                                                                                        kind: 
+                                                                                                                                                                                                                                                                                                            Scope {
+                                                                                                                                                                                                                                                                                                                region_scope: Node(24)
+                                                                                                                                                                                                                                                                                                                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).24)
+                                                                                                                                                                                                                                                                                                                value:
+                                                                                                                                                                                                                                                                                                                    Expr {
+                                                                                                                                                                                                                                                                                                                        ty: (&'{erased} i32,)
+                                                                                                                                                                                                                                                                                                                        temp_scope_id: 24
+                                                                                                                                                                                                                                                                                                                        span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                                                                                                                                                                        kind: 
+                                                                                                                                                                                                                                                                                                                            VarRef {
+                                                                                                                                                                                                                                                                                                                                id: LocalVarId(HirId(DefId(0:6 ~ code2test[6c4d]::main).16))
+                                                                                                                                                                                                                                                                                                                            }
+                                                                                                                                                                                                                                                                                                                    }
+                                                                                                                                                                                                                                                                                                            }
+                                                                                                                                                                                                                                                                                                    }
+                                                                                                                                                                                                                                                                                            }
+                                                                                                                                                                                                                                                                                    }
+                                                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                                                                )
+                                                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                                    ]
+                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                }
+                                                                                                                                                                                                        }
+                                                                                                                                                                                                    ]
+                                                                                                                                                                                                }
+                                                                                                                                                                                        }
+                                                                                                                                                                                }
+                                                                                                                                                                        }
+                                                                                                                                                                    )
+                                                                                                                                                                    else_block: None
+                                                                                                                                                                    hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).33)
+                                                                                                                                                                    span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                }
+                                                                                                                                                            }
+                                                                                                                                                        ]
+                                                                                                                                                        expr:
+                                                                                                                                                            Expr {
+                                                                                                                                                                ty: std::fmt::Arguments<'{erased}>
+                                                                                                                                                                temp_scope_id: 45
+                                                                                                                                                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                kind: 
+                                                                                                                                                                    Scope {
+                                                                                                                                                                        region_scope: Node(45)
+                                                                                                                                                                        hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).45)
+                                                                                                                                                                        value:
+                                                                                                                                                                            Expr {
+                                                                                                                                                                                ty: std::fmt::Arguments<'{erased}>
+                                                                                                                                                                                temp_scope_id: 45
+                                                                                                                                                                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                                kind: 
+                                                                                                                                                                                    Block {
+                                                                                                                                                                                        targeted_by_break: false
+                                                                                                                                                                                        span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                                        region_scope: Node(44)
+                                                                                                                                                                                        safety_mode: BuiltinUnsafe
+                                                                                                                                                                                        stmts: []
+                                                                                                                                                                                        expr:
+                                                                                                                                                                                            Expr {
+                                                                                                                                                                                                ty: std::fmt::Arguments<'{erased}>
+                                                                                                                                                                                                temp_scope_id: 43
+                                                                                                                                                                                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                                                kind: 
+                                                                                                                                                                                                    Scope {
+                                                                                                                                                                                                        region_scope: Node(43)
+                                                                                                                                                                                                        hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).43)
+                                                                                                                                                                                                        value:
+                                                                                                                                                                                                            Expr {
+                                                                                                                                                                                                                ty: std::fmt::Arguments<'{erased}>
+                                                                                                                                                                                                                temp_scope_id: 43
+                                                                                                                                                                                                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                                                                kind: 
+                                                                                                                                                                                                                    Call {
+                                                                                                                                                                                                                        ty: FnDef(DefId(2:13955 ~ core[349f]::fmt::{impl#5}::new), Binder { value: ['{erased}, 19_usize, 1_usize], bound_vars: [] })
+                                                                                                                                                                                                                        from_hir_call: true
+                                                                                                                                                                                                                        fn_span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                                                                        fun:
+                                                                                                                                                                                                                            Expr {
+                                                                                                                                                                                                                                ty: FnDef(DefId(2:13955 ~ core[349f]::fmt::{impl#5}::new), Binder { value: ['{erased}, 19_usize, 1_usize], bound_vars: [] })
+                                                                                                                                                                                                                                temp_scope_id: 41
+                                                                                                                                                                                                                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                                                                                kind: 
+                                                                                                                                                                                                                                    Scope {
+                                                                                                                                                                                                                                        region_scope: Node(41)
+                                                                                                                                                                                                                                        hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).41)
+                                                                                                                                                                                                                                        value:
+                                                                                                                                                                                                                                            Expr {
+                                                                                                                                                                                                                                                ty: FnDef(DefId(2:13955 ~ core[349f]::fmt::{impl#5}::new), Binder { value: ['{erased}, 19_usize, 1_usize], bound_vars: [] })
+                                                                                                                                                                                                                                                temp_scope_id: 41
+                                                                                                                                                                                                                                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                                                                                                kind: 
+                                                                                                                                                                                                                                                    ZstLiteral(user_ty: Some(Canonical { value: UserType { kind: TypeOf(DefId(2:13955 ~ core[349f]::fmt::{impl#5}::new), UserArgs { args: ['^c_0, ^c_BoundConst { var: 1, .. }, ^c_BoundConst { var: 2, .. }], user_self_ty: Some(UserSelfTy { impl_def_id: DefId(2:13953 ~ core[349f]::fmt::{impl#5}), self_ty: std::fmt::Arguments<'^c_3> }) }), bounds: [] }, max_universe: U0, var_kinds: [Region(U0), Const(U0), Const(U0), Region(U0)] }))
+                                                                                                                                                                                                                                            }
+                                                                                                                                                                                                                                    }
+                                                                                                                                                                                                                            }
+                                                                                                                                                                                                                        args: [
+                                                                                                                                                                                                                            Expr {
+                                                                                                                                                                                                                                ty: &'{erased} [u8; 19_usize]
+                                                                                                                                                                                                                                temp_scope_id: 37
+                                                                                                                                                                                                                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                                                                                kind: 
+                                                                                                                                                                                                                                    Scope {
+                                                                                                                                                                                                                                        region_scope: Node(37)
+                                                                                                                                                                                                                                        hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).37)
+                                                                                                                                                                                                                                        value:
+                                                                                                                                                                                                                                            Expr {
+                                                                                                                                                                                                                                                ty: &'{erased} [u8; 19_usize]
+                                                                                                                                                                                                                                                temp_scope_id: 37
+                                                                                                                                                                                                                                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                                                                                                kind: 
+                                                                                                                                                                                                                                                    Borrow (
+                                                                                                                                                                                                                                                        borrow_kind: Shared
+                                                                                                                                                                                                                                                        arg:
+                                                                                                                                                                                                                                                            Expr {
+                                                                                                                                                                                                                                                                ty: [u8; 19_usize]
+                                                                                                                                                                                                                                                                temp_scope_id: 37
+                                                                                                                                                                                                                                                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                                                                                                                kind: 
+                                                                                                                                                                                                                                                                    Deref {
+                                                                                                                                                                                                                                                                        Expr {
+                                                                                                                                                                                                                                                                            ty: &'{erased} [u8; 19_usize]
+                                                                                                                                                                                                                                                                            temp_scope_id: 37
+                                                                                                                                                                                                                                                                            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                                                                                                                            kind: 
+                                                                                                                                                                                                                                                                                Literal( lit: Spanned { node: ByteStr([13, 72, 101, 108, 108, 111, 44, 32, 119, 111, 114, 108, 100, 32, 192, 2, 33, 10, 0], Cooked), span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11) }, neg: false)
+
+                                                                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                                                                    }
+                                                                                                                                                                                                                                                            }
+                                                                                                                                                                                                                                                    )
+                                                                                                                                                                                                                                            }
+                                                                                                                                                                                                                                    }
+                                                                                                                                                                                                                            }
+                                                                                                                                                                                                                            Expr {
+                                                                                                                                                                                                                                ty: &'{erased} [core::fmt::rt::Argument<'{erased}>; 1_usize]
+                                                                                                                                                                                                                                temp_scope_id: 42
+                                                                                                                                                                                                                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                                                                                kind: 
+                                                                                                                                                                                                                                    Scope {
+                                                                                                                                                                                                                                        region_scope: Node(42)
+                                                                                                                                                                                                                                        hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).42)
+                                                                                                                                                                                                                                        value:
+                                                                                                                                                                                                                                            Expr {
+                                                                                                                                                                                                                                                ty: &'{erased} [core::fmt::rt::Argument<'{erased}>; 1_usize]
+                                                                                                                                                                                                                                                temp_scope_id: 42
+                                                                                                                                                                                                                                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                                                                                                kind: 
+                                                                                                                                                                                                                                                    Borrow (
+                                                                                                                                                                                                                                                        borrow_kind: Shared
+                                                                                                                                                                                                                                                        arg:
+                                                                                                                                                                                                                                                            Expr {
+                                                                                                                                                                                                                                                                ty: [core::fmt::rt::Argument<'{erased}>; 1_usize]
+                                                                                                                                                                                                                                                                temp_scope_id: 42
+                                                                                                                                                                                                                                                                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                                                                                                                kind: 
+                                                                                                                                                                                                                                                                    Deref {
+                                                                                                                                                                                                                                                                        Expr {
+                                                                                                                                                                                                                                                                            ty: &'{erased} [core::fmt::rt::Argument<'{erased}>; 1_usize]
+                                                                                                                                                                                                                                                                            temp_scope_id: 42
+                                                                                                                                                                                                                                                                            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                                                                                                                            kind: 
+                                                                                                                                                                                                                                                                                Borrow (
+                                                                                                                                                                                                                                                                                    borrow_kind: Shared
+                                                                                                                                                                                                                                                                                    arg:
+                                                                                                                                                                                                                                                                                        Expr {
+                                                                                                                                                                                                                                                                                            ty: [core::fmt::rt::Argument<'{erased}>; 1_usize]
+                                                                                                                                                                                                                                                                                            temp_scope_id: 36
+                                                                                                                                                                                                                                                                                            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                                                                                                                                            kind: 
+                                                                                                                                                                                                                                                                                                Scope {
+                                                                                                                                                                                                                                                                                                    region_scope: Node(36)
+                                                                                                                                                                                                                                                                                                    hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).36)
+                                                                                                                                                                                                                                                                                                    value:
+                                                                                                                                                                                                                                                                                                        Expr {
+                                                                                                                                                                                                                                                                                                            ty: [core::fmt::rt::Argument<'{erased}>; 1_usize]
+                                                                                                                                                                                                                                                                                                            temp_scope_id: 36
+                                                                                                                                                                                                                                                                                                            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11)
+                                                                                                                                                                                                                                                                                                            kind: 
+                                                                                                                                                                                                                                                                                                                VarRef {
+                                                                                                                                                                                                                                                                                                                    id: LocalVarId(HirId(DefId(0:6 ~ code2test[6c4d]::main).32))
+                                                                                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                                                                                )
+                                                                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                                                                    }
+                                                                                                                                                                                                                                                            }
+                                                                                                                                                                                                                                                    )
+                                                                                                                                                                                                                                            }
+                                                                                                                                                                                                                                    }
+                                                                                                                                                                                                                            }
+                                                                                                                                                                                                                        ]
+                                                                                                                                                                                                                    }
+                                                                                                                                                                                                            }
+                                                                                                                                                                                                    }
+                                                                                                                                                                                            }
+                                                                                                                                                                                    }
+                                                                                                                                                                            }
+                                                                                                                                                                    }
+                                                                                                                                                            }
+                                                                                                                                                    }
+                                                                                                                                            }
+                                                                                                                                    }
+                                                                                                                            }
+                                                                                                                        ]
+                                                                                                                    }
+                                                                                                            }
+                                                                                                    }
+                                                                                            }
+                                                                                    }
+                                                                                }
+                                                                            ]
+                                                                            expr: []
+                                                                        }
+                                                                }
+                                                        }
+                                                }
+                                        }
+                                    }
+                                ]
+                                expr: []
+                            }
+                    }
+            }
+    }
+
+

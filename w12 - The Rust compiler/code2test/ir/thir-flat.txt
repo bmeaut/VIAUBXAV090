@@ -1,0 +1,1250 @@
+DefId(0:3 ~ code2test[6c4d]::t1):
+Thir {
+    body_type: Fn(
+        fn(u64) -> Coroutine(DefId(0:5 ~ code2test[6c4d]::t1::{closure#0}), [(), std::future::ResumeTy, (), u32, (u64,)]),
+    ),
+    loop_hint_attrs: {},
+    arms: [],
+    blocks: [],
+    exprs: [
+        Expr {
+            kind: VarRef {
+                id: LocalVarId(
+                    HirId(DefId(0:3 ~ code2test[6c4d]::t1).3),
+                ),
+            },
+            ty: u64,
+            temp_scope_id: 23,
+            span: src/main.rs:2:28: 4:2 (#0),
+        },
+        Expr {
+            kind: VarRef {
+                id: LocalVarId(
+                    HirId(DefId(0:3 ~ code2test[6c4d]::t1).3),
+                ),
+            },
+            ty: u64,
+            temp_scope_id: 23,
+            span: src/main.rs:2:28: 4:2 (#0),
+        },
+        Expr {
+            kind: Closure(
+                ClosureExpr {
+                    closure_id: DefId(0:5 ~ code2test[6c4d]::t1::{closure#0}),
+                    args: Coroutine(
+                        [
+                            (),
+                            std::future::ResumeTy,
+                            (),
+                            u32,
+                            (u64,),
+                        ],
+                    ),
+                    upvars: [
+                        e0,
+                    ],
+                    movability: Some(
+                        Static,
+                    ),
+                    fake_reads: [
+                        (
+                            e1,
+                            ForLet(
+                                Some(
+                                    DefId(0:5 ~ code2test[6c4d]::t1::{closure#0}),
+                                ),
+                            ),
+                            HirId(DefId(0:3 ~ code2test[6c4d]::t1).5),
+                        ),
+                    ],
+                },
+            ),
+            ty: Coroutine(
+                DefId(0:5 ~ code2test[6c4d]::t1::{closure#0}),
+                [
+                    (),
+                    std::future::ResumeTy,
+                    (),
+                    u32,
+                    (u64,),
+                ],
+            ),
+            temp_scope_id: 23,
+            span: src/main.rs:2:28: 4:2 (#0),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(23),
+                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).23),
+                value: e2,
+            },
+            ty: Coroutine(
+                DefId(0:5 ~ code2test[6c4d]::t1::{closure#0}),
+                [
+                    (),
+                    std::future::ResumeTy,
+                    (),
+                    u32,
+                    (u64,),
+                ],
+            ),
+            temp_scope_id: 23,
+            span: src/main.rs:2:28: 4:2 (#0),
+        },
+    ],
+    stmts: [],
+    params: [
+        Param {
+            pat: Some(
+                Pat {
+                    ty: u64,
+                    span: src/main.rs:2:13: 2:15 (#6),
+                    extra: None,
+                    kind: Binding {
+                        name: "p1",
+                        mode: BindingMode(
+                            No,
+                            Not,
+                        ),
+                        var: LocalVarId(
+                            HirId(DefId(0:3 ~ code2test[6c4d]::t1).3),
+                        ),
+                        ty: u64,
+                        subpattern: None,
+                        is_primary: true,
+                        is_shorthand: false,
+                    },
+                },
+            ),
+            ty: u64,
+            ty_span: Some(
+                src/main.rs:2:17: 2:20 (#0),
+            ),
+            self_kind: None,
+            hir_id: Some(
+                HirId(DefId(0:3 ~ code2test[6c4d]::t1).1),
+            ),
+        },
+    ],
+}
+
+DefId(0:5 ~ code2test[6c4d]::t1::{closure#0}):
+Thir {
+    body_type: Fn(
+        extern "RustCall" fn(std::future::ResumeTy) -> u32,
+    ),
+    loop_hint_attrs: {},
+    arms: [],
+    blocks: [
+        Block {
+            targeted_by_break: false,
+            region_scope: Node(12),
+            span: src/main.rs:2:28: 4:2 (#0),
+            stmts: [],
+            expr: Some(
+                e8,
+            ),
+            safety_mode: Safe,
+        },
+        Block {
+            targeted_by_break: false,
+            region_scope: Node(21),
+            span: src/main.rs:2:28: 4:2 (#8),
+            stmts: [
+                s0,
+            ],
+            expr: Some(
+                e12,
+            ),
+            safety_mode: Safe,
+        },
+    ],
+    exprs: [
+        Expr {
+            kind: UpvarRef {
+                closure_def_id: DefId(0:5 ~ code2test[6c4d]::t1::{closure#0}),
+                var_hir_id: LocalVarId(
+                    HirId(DefId(0:3 ~ code2test[6c4d]::t1).3),
+                ),
+            },
+            ty: u64,
+            temp_scope_id: 5,
+            span: src/main.rs:2:13: 2:15 (#6),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(5),
+                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).5),
+                value: e0,
+            },
+            ty: u64,
+            temp_scope_id: 5,
+            span: src/main.rs:2:13: 2:15 (#6),
+        },
+        Expr {
+            kind: VarRef {
+                id: LocalVarId(
+                    HirId(DefId(0:3 ~ code2test[6c4d]::t1).2),
+                ),
+            },
+            ty: u64,
+            temp_scope_id: 15,
+            span: src/main.rs:3:12: 3:14 (#0),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(15),
+                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).15),
+                value: e2,
+            },
+            ty: u64,
+            temp_scope_id: 15,
+            span: src/main.rs:3:12: 3:14 (#0),
+        },
+        Expr {
+            kind: Cast {
+                source: e3,
+            },
+            ty: u32,
+            temp_scope_id: 14,
+            span: src/main.rs:3:12: 3:21 (#0),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(14),
+                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).14),
+                value: e4,
+            },
+            ty: u32,
+            temp_scope_id: 14,
+            span: src/main.rs:3:12: 3:21 (#0),
+        },
+        Expr {
+            kind: Return {
+                value: Some(
+                    e5,
+                ),
+            },
+            ty: !,
+            temp_scope_id: 13,
+            span: src/main.rs:3:5: 3:21 (#0),
+        },
+        Expr {
+            kind: NeverToAny {
+                source: e6,
+            },
+            ty: u32,
+            temp_scope_id: 13,
+            span: src/main.rs:3:5: 3:21 (#0),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(13),
+                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).13),
+                value: e7,
+            },
+            ty: u32,
+            temp_scope_id: 13,
+            span: src/main.rs:3:5: 3:21 (#0),
+        },
+        Expr {
+            kind: Block {
+                block: b0,
+            },
+            ty: u32,
+            temp_scope_id: 19,
+            span: src/main.rs:2:28: 4:2 (#0),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(19),
+                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).19),
+                value: e9,
+            },
+            ty: u32,
+            temp_scope_id: 19,
+            span: src/main.rs:2:28: 4:2 (#0),
+        },
+        Expr {
+            kind: ValueExpr {
+                source: e10,
+            },
+            ty: u32,
+            temp_scope_id: 20,
+            span: src/main.rs:2:28: 4:2 (#8),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(20),
+                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).20),
+                value: e11,
+            },
+            ty: u32,
+            temp_scope_id: 20,
+            span: src/main.rs:2:28: 4:2 (#8),
+        },
+        Expr {
+            kind: Block {
+                block: b1,
+            },
+            ty: u32,
+            temp_scope_id: 22,
+            span: src/main.rs:2:28: 4:2 (#8),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(22),
+                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).22),
+                value: e13,
+            },
+            ty: u32,
+            temp_scope_id: 22,
+            span: src/main.rs:2:28: 4:2 (#8),
+        },
+    ],
+    stmts: [
+        Stmt {
+            kind: Let {
+                remainder_scope: Remainder { block: 21, first_statement_index: 0},
+                init_scope: Node(7),
+                pattern: Pat {
+                    ty: u64,
+                    span: src/main.rs:2:13: 2:15 (#0),
+                    extra: None,
+                    kind: Binding {
+                        name: "p1",
+                        mode: BindingMode(
+                            No,
+                            Not,
+                        ),
+                        var: LocalVarId(
+                            HirId(DefId(0:3 ~ code2test[6c4d]::t1).2),
+                        ),
+                        ty: u64,
+                        subpattern: None,
+                        is_primary: true,
+                        is_shorthand: false,
+                    },
+                },
+                initializer: Some(
+                    e1,
+                ),
+                else_block: None,
+                hir_id: HirId(DefId(0:3 ~ code2test[6c4d]::t1).6),
+                span: src/main.rs:2:13: 2:15 (#6),
+            },
+        },
+    ],
+    params: [
+        Param {
+            pat: None,
+            ty: Coroutine(
+                DefId(0:5 ~ code2test[6c4d]::t1::{closure#0}),
+                [
+                    (),
+                    std::future::ResumeTy,
+                    (),
+                    u32,
+                    (u64,),
+                ],
+            ),
+            ty_span: None,
+            self_kind: None,
+            hir_id: None,
+        },
+        Param {
+            pat: Some(
+                Pat {
+                    ty: std::future::ResumeTy,
+                    span: src/main.rs:2:28: 4:2 (#0),
+                    extra: None,
+                    kind: Binding {
+                        name: "_task_context",
+                        mode: BindingMode(
+                            No,
+                            Mut,
+                        ),
+                        var: LocalVarId(
+                            HirId(DefId(0:3 ~ code2test[6c4d]::t1).10),
+                        ),
+                        ty: std::future::ResumeTy,
+                        subpattern: None,
+                        is_primary: true,
+                        is_shorthand: false,
+                    },
+                },
+            ),
+            ty: std::future::ResumeTy,
+            ty_span: Some(
+                src/main.rs:2:28: 4:2 (#7),
+            ),
+            self_kind: None,
+            hir_id: Some(
+                HirId(DefId(0:3 ~ code2test[6c4d]::t1).11),
+            ),
+        },
+    ],
+}
+
+DefId(0:6 ~ code2test[6c4d]::main):
+Thir {
+    body_type: Fn(
+        fn(),
+    ),
+    loop_hint_attrs: {},
+    arms: [],
+    blocks: [
+        Block {
+            targeted_by_break: false,
+            region_scope: Node(44),
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+            stmts: [],
+            expr: Some(
+                e37,
+            ),
+            safety_mode: BuiltinUnsafe,
+        },
+        Block {
+            targeted_by_break: false,
+            region_scope: Node(46),
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+            stmts: [
+                s1,
+                s2,
+            ],
+            expr: Some(
+                e39,
+            ),
+            safety_mode: Safe,
+        },
+        Block {
+            targeted_by_break: false,
+            region_scope: Node(9),
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:147:23: 149:6 (#4),
+            stmts: [
+                s3,
+            ],
+            expr: None,
+            safety_mode: Safe,
+        },
+        Block {
+            targeted_by_break: false,
+            region_scope: Node(1),
+            span: src/main.rs:6:11: 10:2 (#0),
+            stmts: [
+                s0,
+                s4,
+            ],
+            expr: None,
+            safety_mode: Safe,
+        },
+    ],
+    exprs: [
+        Expr {
+            kind: Literal {
+                lit: Spanned {
+                    node: Int(
+                        Pu128(
+                            41,
+                        ),
+                        Unsuffixed,
+                    ),
+                    span: src/main.rs:7:15: 7:17 (#0),
+                },
+                neg: false,
+            },
+            ty: i32,
+            temp_scope_id: 4,
+            span: src/main.rs:7:15: 7:17 (#0),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(4),
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).4),
+                value: e0,
+            },
+            ty: i32,
+            temp_scope_id: 4,
+            span: src/main.rs:7:15: 7:17 (#0),
+        },
+        Expr {
+            kind: Literal {
+                lit: Spanned {
+                    node: Int(
+                        Pu128(
+                            1,
+                        ),
+                        Unsuffixed,
+                    ),
+                    span: src/main.rs:7:18: 7:19 (#0),
+                },
+                neg: false,
+            },
+            ty: i32,
+            temp_scope_id: 5,
+            span: src/main.rs:7:18: 7:19 (#0),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(5),
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).5),
+                value: e2,
+            },
+            ty: i32,
+            temp_scope_id: 5,
+            span: src/main.rs:7:18: 7:19 (#0),
+        },
+        Expr {
+            kind: Binary {
+                op: Add,
+                lhs: e1,
+                rhs: e3,
+            },
+            ty: i32,
+            temp_scope_id: 3,
+            span: src/main.rs:7:15: 7:19 (#0),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(3),
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).3),
+                value: e4,
+            },
+            ty: i32,
+            temp_scope_id: 3,
+            span: src/main.rs:7:15: 7:19 (#0),
+        },
+        Expr {
+            kind: VarRef {
+                id: LocalVarId(
+                    HirId(DefId(0:6 ~ code2test[6c4d]::main).7),
+                ),
+            },
+            ty: i32,
+            temp_scope_id: 17,
+            span: src/main.rs:9:29: 9:32 (#0),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(17),
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).17),
+                value: e6,
+            },
+            ty: i32,
+            temp_scope_id: 17,
+            span: src/main.rs:9:29: 9:32 (#0),
+        },
+        Expr {
+            kind: Borrow {
+                borrow_kind: Shared,
+                arg: e7,
+            },
+            ty: &'{erased} i32,
+            temp_scope_id: 19,
+            span: src/main.rs:9:29: 9:32 (#11),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(19),
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).19),
+                value: e8,
+            },
+            ty: &'{erased} i32,
+            temp_scope_id: 19,
+            span: src/main.rs:9:29: 9:32 (#11),
+        },
+        Expr {
+            kind: Tuple {
+                fields: [
+                    e9,
+                ],
+            },
+            ty: (&'{erased} i32,),
+            temp_scope_id: 20,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(20),
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).20),
+                value: e10,
+            },
+            ty: (&'{erased} i32,),
+            temp_scope_id: 20,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+        },
+        Expr {
+            kind: VarRef {
+                id: LocalVarId(
+                    HirId(DefId(0:6 ~ code2test[6c4d]::main).16),
+                ),
+            },
+            ty: (&'{erased} i32,),
+            temp_scope_id: 24,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(24),
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).24),
+                value: e12,
+            },
+            ty: (&'{erased} i32,),
+            temp_scope_id: 24,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+        },
+        Expr {
+            kind: Field {
+                lhs: e13,
+                variant_index: 0,
+                name: 0,
+            },
+            ty: &'{erased} i32,
+            temp_scope_id: 25,
+            span: src/main.rs:9:28: 9:33 (#11),
+        },
+        Expr {
+            kind: Deref {
+                arg: e14,
+            },
+            ty: i32,
+            temp_scope_id: 25,
+            span: src/main.rs:9:28: 9:33 (#11),
+        },
+        Expr {
+            kind: Borrow {
+                borrow_kind: Shared,
+                arg: e15,
+            },
+            ty: &'{erased} i32,
+            temp_scope_id: 25,
+            span: src/main.rs:9:28: 9:33 (#11),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(25),
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).25),
+                value: e16,
+            },
+            ty: &'{erased} i32,
+            temp_scope_id: 25,
+            span: src/main.rs:9:28: 9:33 (#11),
+        },
+        Expr {
+            kind: ZstLiteral {
+                user_ty: Some(
+                    Canonical {
+                        value: UserType {
+                            kind: TypeOf(
+                                DefId(2:13846 ~ core[349f]::fmt::rt::{impl#0}::new_display),
+                                UserArgs {
+                                    args: [
+                                        '^c_0,
+                                        ^c_1,
+                                    ],
+                                    user_self_ty: Some(
+                                        UserSelfTy {
+                                            impl_def_id: DefId(2:13845 ~ core[349f]::fmt::rt::{impl#0}),
+                                            self_ty: core::fmt::rt::Argument<'^c_2>,
+                                        },
+                                    ),
+                                },
+                            ),
+                            bounds: [],
+                        },
+                        max_universe: U0,
+                        var_kinds: [
+                            Region(
+                                U0,
+                            ),
+                            Ty {
+                                ui: U0,
+                                sub_root: 1,
+                            },
+                            Region(
+                                U0,
+                            ),
+                        ],
+                    },
+                ),
+            },
+            ty: FnDef(
+                DefId(2:13846 ~ core[349f]::fmt::rt::{impl#0}::new_display),
+                Binder {
+                    value: [
+                        '{erased},
+                        i32,
+                    ],
+                    bound_vars: [
+                        Region(
+                            BrNamed(DefId(2:79266 ~ core[349f]::fmt::rt::{impl#0}::new_display::'_#3)),
+                        ),
+                    ],
+                },
+            ),
+            temp_scope_id: 29,
+            span: src/main.rs:9:28: 9:33 (#11),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(29),
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).29),
+                value: e18,
+            },
+            ty: FnDef(
+                DefId(2:13846 ~ core[349f]::fmt::rt::{impl#0}::new_display),
+                Binder {
+                    value: [
+                        '{erased},
+                        i32,
+                    ],
+                    bound_vars: [
+                        Region(
+                            BrNamed(DefId(2:79266 ~ core[349f]::fmt::rt::{impl#0}::new_display::'_#3)),
+                        ),
+                    ],
+                },
+            ),
+            temp_scope_id: 29,
+            span: src/main.rs:9:28: 9:33 (#11),
+        },
+        Expr {
+            kind: Call {
+                ty: FnDef(
+                    DefId(2:13846 ~ core[349f]::fmt::rt::{impl#0}::new_display),
+                    Binder {
+                        value: [
+                            '{erased},
+                            i32,
+                        ],
+                        bound_vars: [
+                            Region(
+                                BrNamed(DefId(2:79266 ~ core[349f]::fmt::rt::{impl#0}::new_display::'_#3)),
+                            ),
+                        ],
+                    },
+                ),
+                fun: e19,
+                args: [
+                    e17,
+                ],
+                from_hir_call: true,
+                fn_span: src/main.rs:9:28: 9:33 (#11),
+            },
+            ty: core::fmt::rt::Argument<'{erased}>,
+            temp_scope_id: 30,
+            span: src/main.rs:9:28: 9:33 (#11),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(30),
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).30),
+                value: e20,
+            },
+            ty: core::fmt::rt::Argument<'{erased}>,
+            temp_scope_id: 30,
+            span: src/main.rs:9:28: 9:33 (#11),
+        },
+        Expr {
+            kind: Array {
+                fields: [
+                    e21,
+                ],
+            },
+            ty: [core::fmt::rt::Argument<'{erased}>; 1_usize],
+            temp_scope_id: 31,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(31),
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).31),
+                value: e22,
+            },
+            ty: [core::fmt::rt::Argument<'{erased}>; 1_usize],
+            temp_scope_id: 31,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+        },
+        Expr {
+            kind: Literal {
+                lit: Spanned {
+                    node: ByteStr(
+                        [
+                            13,
+                            72,
+                            101,
+                            108,
+                            108,
+                            111,
+                            44,
+                            32,
+                            119,
+                            111,
+                            114,
+                            108,
+                            100,
+                            32,
+                            192,
+                            2,
+                            33,
+                            10,
+                            0,
+                        ],
+                        Cooked,
+                    ),
+                    span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                },
+                neg: false,
+            },
+            ty: &'{erased} [u8; 19_usize],
+            temp_scope_id: 37,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+        },
+        Expr {
+            kind: Deref {
+                arg: e24,
+            },
+            ty: [u8; 19_usize],
+            temp_scope_id: 37,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+        },
+        Expr {
+            kind: Borrow {
+                borrow_kind: Shared,
+                arg: e25,
+            },
+            ty: &'{erased} [u8; 19_usize],
+            temp_scope_id: 37,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(37),
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).37),
+                value: e26,
+            },
+            ty: &'{erased} [u8; 19_usize],
+            temp_scope_id: 37,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+        },
+        Expr {
+            kind: VarRef {
+                id: LocalVarId(
+                    HirId(DefId(0:6 ~ code2test[6c4d]::main).32),
+                ),
+            },
+            ty: [core::fmt::rt::Argument<'{erased}>; 1_usize],
+            temp_scope_id: 36,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(36),
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).36),
+                value: e28,
+            },
+            ty: [core::fmt::rt::Argument<'{erased}>; 1_usize],
+            temp_scope_id: 36,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+        },
+        Expr {
+            kind: Borrow {
+                borrow_kind: Shared,
+                arg: e29,
+            },
+            ty: &'{erased} [core::fmt::rt::Argument<'{erased}>; 1_usize],
+            temp_scope_id: 42,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+        },
+        Expr {
+            kind: Deref {
+                arg: e30,
+            },
+            ty: [core::fmt::rt::Argument<'{erased}>; 1_usize],
+            temp_scope_id: 42,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+        },
+        Expr {
+            kind: Borrow {
+                borrow_kind: Shared,
+                arg: e31,
+            },
+            ty: &'{erased} [core::fmt::rt::Argument<'{erased}>; 1_usize],
+            temp_scope_id: 42,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(42),
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).42),
+                value: e32,
+            },
+            ty: &'{erased} [core::fmt::rt::Argument<'{erased}>; 1_usize],
+            temp_scope_id: 42,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+        },
+        Expr {
+            kind: ZstLiteral {
+                user_ty: Some(
+                    Canonical {
+                        value: UserType {
+                            kind: TypeOf(
+                                DefId(2:13955 ~ core[349f]::fmt::{impl#5}::new),
+                                UserArgs {
+                                    args: [
+                                        '^c_0,
+                                        ^c_BoundConst { var: 1, .. },
+                                        ^c_BoundConst { var: 2, .. },
+                                    ],
+                                    user_self_ty: Some(
+                                        UserSelfTy {
+                                            impl_def_id: DefId(2:13953 ~ core[349f]::fmt::{impl#5}),
+                                            self_ty: std::fmt::Arguments<'^c_3>,
+                                        },
+                                    ),
+                                },
+                            ),
+                            bounds: [],
+                        },
+                        max_universe: U0,
+                        var_kinds: [
+                            Region(
+                                U0,
+                            ),
+                            Const(
+                                U0,
+                            ),
+                            Const(
+                                U0,
+                            ),
+                            Region(
+                                U0,
+                            ),
+                        ],
+                    },
+                ),
+            },
+            ty: FnDef(
+                DefId(2:13955 ~ core[349f]::fmt::{impl#5}::new),
+                Binder {
+                    value: [
+                        '{erased},
+                        19_usize,
+                        1_usize,
+                    ],
+                    bound_vars: [],
+                },
+            ),
+            temp_scope_id: 41,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(41),
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).41),
+                value: e34,
+            },
+            ty: FnDef(
+                DefId(2:13955 ~ core[349f]::fmt::{impl#5}::new),
+                Binder {
+                    value: [
+                        '{erased},
+                        19_usize,
+                        1_usize,
+                    ],
+                    bound_vars: [],
+                },
+            ),
+            temp_scope_id: 41,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+        },
+        Expr {
+            kind: Call {
+                ty: FnDef(
+                    DefId(2:13955 ~ core[349f]::fmt::{impl#5}::new),
+                    Binder {
+                        value: [
+                            '{erased},
+                            19_usize,
+                            1_usize,
+                        ],
+                        bound_vars: [],
+                    },
+                ),
+                fun: e35,
+                args: [
+                    e27,
+                    e33,
+                ],
+                from_hir_call: true,
+                fn_span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+            },
+            ty: std::fmt::Arguments<'{erased}>,
+            temp_scope_id: 43,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(43),
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).43),
+                value: e36,
+            },
+            ty: std::fmt::Arguments<'{erased}>,
+            temp_scope_id: 43,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+        },
+        Expr {
+            kind: Block {
+                block: b0,
+            },
+            ty: std::fmt::Arguments<'{erased}>,
+            temp_scope_id: 45,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(45),
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).45),
+                value: e38,
+            },
+            ty: std::fmt::Arguments<'{erased}>,
+            temp_scope_id: 45,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+        },
+        Expr {
+            kind: Block {
+                block: b1,
+            },
+            ty: std::fmt::Arguments<'{erased}>,
+            temp_scope_id: 15,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#5),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(15),
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).15),
+                value: e40,
+            },
+            ty: std::fmt::Arguments<'{erased}>,
+            temp_scope_id: 15,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#5),
+        },
+        Expr {
+            kind: ZstLiteral {
+                user_ty: None,
+            },
+            ty: FnDef(
+                DefId(1:3408 ~ std[7996]::io::stdio::_print),
+                Binder {
+                    value: [],
+                    bound_vars: [
+                        Region(
+                            BrNamed(DefId(1:14784 ~ std[7996]::io::stdio::_print::'_)),
+                        ),
+                    ],
+                },
+            ),
+            temp_scope_id: 11,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:9: 148:27 (#4),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(11),
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).11),
+                value: e42,
+            },
+            ty: FnDef(
+                DefId(1:3408 ~ std[7996]::io::stdio::_print),
+                Binder {
+                    value: [],
+                    bound_vars: [
+                        Region(
+                            BrNamed(DefId(1:14784 ~ std[7996]::io::stdio::_print::'_)),
+                        ),
+                    ],
+                },
+            ),
+            temp_scope_id: 11,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:9: 148:27 (#4),
+        },
+        Expr {
+            kind: Call {
+                ty: FnDef(
+                    DefId(1:3408 ~ std[7996]::io::stdio::_print),
+                    Binder {
+                        value: [],
+                        bound_vars: [
+                            Region(
+                                BrNamed(DefId(1:14784 ~ std[7996]::io::stdio::_print::'_)),
+                            ),
+                        ],
+                    },
+                ),
+                fun: e43,
+                args: [
+                    e41,
+                ],
+                from_hir_call: true,
+                fn_span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:9: 148:62 (#4),
+            },
+            ty: (),
+            temp_scope_id: 10,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:9: 148:62 (#4),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(10),
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).10),
+                value: e44,
+            },
+            ty: (),
+            temp_scope_id: 10,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:9: 148:62 (#4),
+        },
+        Expr {
+            kind: Block {
+                block: b2,
+            },
+            ty: (),
+            temp_scope_id: 8,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:147:23: 149:6 (#4),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(8),
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).8),
+                value: e46,
+            },
+            ty: (),
+            temp_scope_id: 8,
+            span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:147:23: 149:6 (#4),
+        },
+        Expr {
+            kind: Block {
+                block: b3,
+            },
+            ty: (),
+            temp_scope_id: 49,
+            span: src/main.rs:6:11: 10:2 (#0),
+        },
+        Expr {
+            kind: Scope {
+                region_scope: Node(49),
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).49),
+                value: e48,
+            },
+            ty: (),
+            temp_scope_id: 49,
+            span: src/main.rs:6:11: 10:2 (#0),
+        },
+    ],
+    stmts: [
+        Stmt {
+            kind: Let {
+                remainder_scope: Remainder { block: 1, first_statement_index: 0},
+                init_scope: Node(2),
+                pattern: Pat {
+                    ty: i32,
+                    span: src/main.rs:7:9: 7:12 (#0),
+                    extra: None,
+                    kind: Binding {
+                        name: "ans",
+                        mode: BindingMode(
+                            No,
+                            Not,
+                        ),
+                        var: LocalVarId(
+                            HirId(DefId(0:6 ~ code2test[6c4d]::main).7),
+                        ),
+                        ty: i32,
+                        subpattern: None,
+                        is_primary: true,
+                        is_shorthand: false,
+                    },
+                },
+                initializer: Some(
+                    e5,
+                ),
+                else_block: None,
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).6),
+                span: src/main.rs:7:5: 7:19 (#0),
+            },
+        },
+        Stmt {
+            kind: Let {
+                remainder_scope: Remainder { block: 46, first_statement_index: 0},
+                init_scope: Node(22),
+                pattern: Pat {
+                    ty: (&'{erased} i32,),
+                    span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                    extra: None,
+                    kind: Binding {
+                        name: "args",
+                        mode: BindingMode(
+                            No,
+                            Not,
+                        ),
+                        var: LocalVarId(
+                            HirId(DefId(0:6 ~ code2test[6c4d]::main).16),
+                        ),
+                        ty: (&'{erased} i32,),
+                        subpattern: None,
+                        is_primary: true,
+                        is_shorthand: false,
+                    },
+                },
+                initializer: Some(
+                    e11,
+                ),
+                else_block: None,
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).21),
+                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+            },
+        },
+        Stmt {
+            kind: Let {
+                remainder_scope: Remainder { block: 46, first_statement_index: 1},
+                init_scope: Node(34),
+                pattern: Pat {
+                    ty: [core::fmt::rt::Argument<'{erased}>; 1_usize],
+                    span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+                    extra: None,
+                    kind: Binding {
+                        name: "args",
+                        mode: BindingMode(
+                            No,
+                            Not,
+                        ),
+                        var: LocalVarId(
+                            HirId(DefId(0:6 ~ code2test[6c4d]::main).32),
+                        ),
+                        ty: [core::fmt::rt::Argument<'{erased}>; 1_usize],
+                        subpattern: None,
+                        is_primary: true,
+                        is_shorthand: false,
+                    },
+                },
+                initializer: Some(
+                    e23,
+                ),
+                else_block: None,
+                hir_id: HirId(DefId(0:6 ~ code2test[6c4d]::main).33),
+                span: /rustc/6c709eb428d472a3c3d93681c1ba37d44a1c27cf/library/std/src/macros.rs:148:28: 148:61 (#11),
+            },
+        },
+        Stmt {
+            kind: Expr {
+                scope: Node(47),
+                expr: e45,
+            },
+        },
+        Stmt {
+            kind: Expr {
+                scope: Node(48),
+                expr: e47,
+            },
+        },
+    ],
+    params: [],
+}
+
